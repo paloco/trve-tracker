@@ -105,6 +105,7 @@ def pie(raiz, informe):
 {falta}
 <p>Los datos salen de medios, productoras y ticketeras que hacen la pega de verdad: <a href="{raiz}fuentes/">conócelos aquí</a>.</p>
 <p>Actualizado el {humano(dia) if dia else "día del juicio"}. Confirma siempre en la ticketera antes de comprar.</p>
+<p>Sitio mantenido por Pablo Ibacache.</p>
 </div></footer>
 <button type="button" class="salir">No entiendo niuna wea</button>"""
 
