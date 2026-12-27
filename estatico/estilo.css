@@ -39,9 +39,8 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
 .agendar > .boton:hover, .agendar[open] > .boton { border-color: var(--tinta); }
 .menu { position: relative; }
 .menu > div { position: absolute; z-index: 5; top: calc(100% + .35rem); right: 0; width: min(19rem, calc(100vw - 2rem)); padding: .35rem; background: var(--hoja); border: 2px solid var(--tinta); border-radius: 3px; box-shadow: 0 6px 18px #0004; }
-.menu.izq > div { left: 0; right: auto; }
-.menu > div a, .menu > div button { display: block; width: 100%; padding: .65rem .75rem; border: 0; background: none; color: inherit; font: inherit; font-weight: 600; text-align: left; text-decoration: none; cursor: pointer; }
-.menu > div :is(a, button):hover { background: var(--tinta); color: var(--papel); }
+.menu > div a { display: block; width: 100%; padding: .65rem .75rem; color: inherit; font-weight: 600; text-decoration: none; }
+.menu > div a:hover { background: var(--tinta); color: var(--papel); }
 .menu p { margin: .25rem .75rem .5rem; font-size: .875rem; color: var(--gris); }
 
 /* Modos */
@@ -132,7 +131,7 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
 /* --- Maluli: ilegible a propósito. La salida siempre se lee. --- */
 .maluli { --texto: Unifraktur, fantasy; --titular: Unifraktur, fantasy; --acento: #fff; --gris: #fff; --sobre-acento: #000; }
 .maluli :is(button, input, .boton, .chip) { font-family: Unifraktur, fantasy; }
-.maluli :is(.cabeza p, .barra .boton, .modos, .chip, .buscar, .mes, .ojo, .pie .ancho, .volver, .prosa > *, .grande > :not(h1, .acciones)) { filter: url(#podrido); }
+.maluli :is(.cabeza p, .modos, .chip, .buscar, .mes, .ojo, .pie .ancho, .volver, .prosa > *, .grande > :not(h1, .acciones)) { filter: url(#podrido); }
 .maluli .show { filter: url(#podrido); content-visibility: auto; contain-intrinsic-size: auto 11rem; }
 .maluli .show:has(.menu[open]) { filter: none; content-visibility: visible; }
 .maluli .logo { background: #000; box-shadow: none; }

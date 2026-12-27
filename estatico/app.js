@@ -6,7 +6,7 @@
   const plano = s => s.normalize("NFKD").replace(/[\u0300-\u036f'’`´]/g, "").toLowerCase().replace(/\$/g, "s").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, " ").trim();
 
   // Lo que solo sirve con JavaScript aparece recién aquí.
-  $$(".modos, .filtros, [data-copiar]").forEach(x => { x.hidden = false; });
+  $$(".modos, .filtros").forEach(x => { x.hidden = false; });
 
   // --- Lista ---
   const shows = $$(".show");
@@ -63,10 +63,6 @@
   // --- Menús: uno abierto a la vez, se cierran con Escape o al tocar fuera ---
   const cerrar = menos => $$(".menu[open]").forEach(m => { if (m !== menos) m.open = false; });
   document.addEventListener("click", ev => cerrar(ev.target.closest(".menu")));
-  $$("[data-copiar]").forEach(b => b.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "Copiada"; }
-    catch { b.textContent = b.dataset.copiar; }
-  }));
 
   // --- Modos ---
   const salir = document.querySelector(".salir");
