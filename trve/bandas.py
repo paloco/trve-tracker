@@ -53,14 +53,15 @@ def completar():
     auto = config.leer_json("bandas-auto.json", {})
     for nombre, d in config.toml("bandas.toml")["bandas"].items():
         d = {} if isinstance(d, str) else d
-        if nombre in auto or "fest" in nombre.lower():
+        fijo = d.get("mbid")  # Escrito a mano: se busca justo ese artista.
+        if (nombre in auto and fijo in (None, auto[nombre].get("mbid"))) or "fest" in nombre.lower():
             continue
         try:
-            a = elegir(nombre, consultar("artist", query=f'artist:"{nombre}"', limit=15).get("artists", []), d.get("pais"))
+            mbid = fijo or (elegir(nombre, consultar("artist", query=f'artist:"{nombre}"', limit=15).get("artists", []), d.get("pais")) or {}).get("id")
             datos = {}
-            if a:
-                rel = consultar(f"artist/{a['id']}", inc="url-rels").get("relations", [])
-                datos = {k: v for k, v in (("mbid", a["id"]), ("pais", a.get("country")), ("escuchar", escuchar(rel))) if v}
+            if mbid:
+                a = consultar(f"artist/{mbid}", inc="url-rels")
+                datos = {k: v for k, v in (("mbid", mbid), ("pais", a.get("country")), ("escuchar", escuchar(a.get("relations", [])))) if v}
         except Exception as e:  # noqa: BLE001 - se reintenta en la próxima corrida
             print("  después:", nombre, type(e).__name__)
             continue

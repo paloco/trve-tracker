@@ -44,14 +44,26 @@
   "pais": "SE",
   "escuchar": "https://archenemyofficial.bandcamp.com/"
  },
- "Avatar": {},
+ "Avatar": {
+  "mbid": "a8d77515-f7b7-4d71-9646-8446a3b2a341",
+  "pais": "SE",
+  "escuchar": "https://avatarmetal.bandcamp.com/"
+ },
  "Beast in Black": {
   "mbid": "bba23ba3-5f01-4b19-b57b-8ce3230573de",
   "pais": "FI",
   "escuchar": "https://beastinblack.bandcamp.com/"
  },
- "Biohazard": {},
- "Blasart": {},
+ "Biohazard": {
+  "mbid": "be5fe2ab-007c-4610-8d53-d81675d06a09",
+  "pais": "US",
+  "escuchar": "https://open.spotify.com/artist/3nhxXtHwC2TookQyqQlFK1"
+ },
+ "Blasart": {
+  "mbid": "16161d72-1431-4874-9364-b94beab3769b",
+  "pais": "CL",
+  "escuchar": "https://blasart.bandcamp.com/"
+ },
  "Blaze Bayley": {
   "mbid": "fa7dae50-95f8-434b-af06-c8cdb3c9471a",
   "pais": "GB",
@@ -62,9 +74,21 @@
   "pais": "JP",
   "escuchar": "https://boris.bandcamp.com/"
  },
- "Born in Saturn": {},
- "Cavalera": {},
- "Clouds": {},
+ "Born in Saturn": {
+  "mbid": "91db5cea-3c82-4426-9eaa-cfe19c570173",
+  "pais": "CL",
+  "escuchar": "https://open.spotify.com/artist/2NeQcNds1jiTqzvvWmdR7a"
+ },
+ "Cavalera": {
+  "mbid": "5bd1060b-8608-4817-93ca-207f7c828e2f",
+  "pais": "US",
+  "escuchar": "https://cavaleraconspiracy.bandcamp.com/"
+ },
+ "Clouds": {
+  "mbid": "ef0117f9-a023-405d-a3a4-d3701b17b8fb",
+  "pais": "RO",
+  "escuchar": "https://cloudsofficial.bandcamp.com/"
+ },
  "Criminal": {
   "mbid": "34dc3c84-5bfd-4850-b3f1-f9f4ad63d810",
   "pais": "CL",
@@ -94,15 +118,30 @@
   "mbid": "30bccd97-7c35-4d45-8c93-f5168bec2767",
   "pais": "CL"
  },
- "Edu Falaschi": {},
+ "Edu Falaschi": {
+  "mbid": "58c9cedb-39ee-4c96-851d-80b19bd13efc",
+  "pais": "BR"
+ },
  "Eleine": {
   "mbid": "9647af11-93a4-40e8-81f9-b0f8975ab416",
   "pais": "SE",
   "escuchar": "https://eleine.bandcamp.com/"
  },
- "Emperor": {},
- "Epica": {},
- "Equilibrium": {},
+ "Emperor": {
+  "mbid": "d9951785-7906-4daf-9a60-21753bf64aa9",
+  "pais": "NO",
+  "escuchar": "https://open.spotify.com/artist/1X5GZczoeLgB3KlIX1MRFo"
+ },
+ "Epica": {
+  "mbid": "21985b14-1b0d-44fe-b357-310b29bba510",
+  "pais": "NL",
+  "escuchar": "https://epicaband.bandcamp.com/"
+ },
+ "Equilibrium": {
+  "mbid": "43dc147b-a289-4e64-b115-6b86f9e47de9",
+  "pais": "DE",
+  "escuchar": "https://open.spotify.com/artist/5KvkOKroKLz202ioXfGWR2"
+ },
  "Europe": {
   "mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
   "pais": "SE",
@@ -175,7 +214,11 @@
   "mbid": "b0016af8-3953-47ce-b865-475a770d7b17",
   "escuchar": "https://open.spotify.com/artist/5VI8SBEX7uSvoHsdI5xNVJ"
  },
- "King Diamond": {},
+ "King Diamond": {
+  "mbid": "00565b31-14a3-4913-bd22-385eb40dd13c",
+  "pais": "DK",
+  "escuchar": "https://kingdiamond.bandcamp.com/"
+ },
  "Kollosal Remains": {},
  "Lacuna Coil": {
   "mbid": "6fea1339-260c-40fe-bb7a-ace5c8438955",
@@ -192,7 +235,11 @@
   "pais": "CL",
   "escuchar": "https://mardegrises.bandcamp.com/"
  },
- "Masterplan": {},
+ "Masterplan": {
+  "mbid": "bd496eba-155e-49ba-9a92-56e3fdfd1ea2",
+  "pais": "DE",
+  "escuchar": "https://open.spotify.com/artist/1OHNvr18TssBKYK0A75yvx"
+ },
  "Mastodon": {
   "mbid": "bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
   "pais": "US",
@@ -232,7 +279,11 @@
   "pais": "FI",
   "escuchar": "https://omniumgatherum.bandcamp.com/"
  },
- "Overkill": {},
+ "Overkill": {
+  "mbid": "97fa7dd1-4706-4fad-b6ff-e099a37837fc",
+  "pais": "US",
+  "escuchar": "https://overkillmetal.bandcamp.com/"
+ },
  "Pentagram Chile": {
   "mbid": "3c55c2ff-ac8d-43b1-a0e2-ef0c6a21c202",
   "pais": "CL",
@@ -249,7 +300,7 @@
   "escuchar": "https://open.spotify.com/artist/632M26jlmnCrL8CqD5i7Kd"
  },
  "Rhapsody": {
-  "mbid": "4e0dffde-ad2d-45b7-9c75-d57ce55de061",
+  "mbid": "8bf9b24b-e802-4ab6-b342-b348e20b58d4",
   "pais": "IT",
   "escuchar": "https://open.spotify.com/artist/0zQfrabOFYf36Ikb6PXcCY"
  },
@@ -336,8 +387,14 @@
   "pais": "NO",
   "escuchar": "https://urgehal.bandcamp.com/"
  },
- "Vomitory": {},
- "White Lion": {},
+ "Vomitory": {
+  "mbid": "2c037568-e91d-47c7-86e1-495107d5252a",
+  "pais": "SE",
+  "escuchar": "https://vomitory.bandcamp.com/"
+ },
+ "White Lion": {
+  "mbid": "ebb49265-3075-4a82-8cc5-98ff748eb93d"
+ },
  "Within Temptation": {
   "mbid": "eace2373-31c8-4aba-9a5c-7bce22dd140a",
   "pais": "NL",

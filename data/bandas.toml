@@ -25,9 +25,9 @@ excluir = [
 "Pentagram Chile" = { estilo = "death metal", pais = "CL", alias = ["Pentagram"] }
 "Invocation Spells" = { estilo = "black/thrash metal", pais = "CL" }
 "Kollosal Remains" = { estilo = "death metal", pais = "CL" }
-"Born in Saturn" = { estilo = "death metal", pais = "CL" }
+"Born in Saturn" = { estilo = "death metal", pais = "CL", mbid = "91db5cea-3c82-4426-9eaa-cfe19c570173" }
 "Stigmatized" = { estilo = "death metal", pais = "CL" }
-"Blasart" = { estilo = "death metal", pais = "CL" }
+"Blasart" = { estilo = "death metal", pais = "CL", mbid = "16161d72-1431-4874-9364-b94beab3769b" }
 "Critical Defiance" = { estilo = "thrash metal", pais = "CL" }
 "Jesucristo Metalstar" = { estilo = "ópera metal", pais = "CL" }
 "Power of Metal Fest" = { estilo = "festival de metal", pais = "CL", alias = ["PowerofMetal", "Power of Metal"] }
@@ -38,19 +38,19 @@ excluir = [
 "Alcest" = "blackgaze"
 "Saor" = "black metal atmosférico"
 "Kanonenfieber" = "black/death metal"
-"Emperor" = "black metal"
-"Vomitory" = "death metal"
+"Emperor" = { estilo = "black metal", mbid = "d9951785-7906-4daf-9a60-21753bf64aa9" }
+"Vomitory" = { estilo = "death metal", mbid = "2c037568-e91d-47c7-86e1-495107d5252a" }
 "Omnium Gatherum" = "death metal melódico"
 "Amon Amarth" = "death metal melódico"
 "Arch Enemy" = "death metal melódico"
-"Cavalera" = { estilo = "thrash metal", alias = ["Cavalera Chaos A.D.", "Cavalera Conspiracy"] }
+"Cavalera" = { estilo = "thrash metal", alias = ["Cavalera Chaos A.D.", "Cavalera Conspiracy"], mbid = "5bd1060b-8608-4817-93ca-207f7c828e2f" }
 
 # Thrash, speed, heavy, power
 "Critical Fear" = "thrash metal"
-"Overkill" = "thrash metal"
+"Overkill" = { estilo = "thrash metal", mbid = "97fa7dd1-4706-4fad-b6ff-e099a37837fc" }
 "Hirax" = "thrash metal"
 "Sabïre" = "heavy metal"
-"King Diamond" = "heavy metal"
+"King Diamond" = { estilo = "heavy metal", mbid = "00565b31-14a3-4913-bd22-385eb40dd13c" }
 "KK's Priest" = "heavy metal"
 "Metal Church" = "heavy/thrash metal"
 "Quiet Riot" = "heavy metal"
@@ -59,20 +59,22 @@ excluir = [
 "Uli Jon Roth" = "hard rock neoclásico"
 "The Iron Maidens" = "tributo a Iron Maiden"
 "Jelusick" = { estilo = "heavy metal", alias = ["Dino Jelusick"] }
-"Edu Falaschi" = "power metal"
+"Edu Falaschi" = { estilo = "power metal", mbid = "58c9cedb-39ee-4c96-851d-80b19bd13efc" }
 "HammerFall" = "power metal"
 "Beast in Black" = "power metal"
-"Rhapsody" = "power metal sinfónico"
+# Con Lione y Turilli. MusicBrainz la une con Rhapsody of Fire, pero setlist.fm la separa con este mbid.
+"Rhapsody" = { estilo = "power metal sinfónico", mbid = "8bf9b24b-e802-4ab6-b342-b348e20b58d4" }
 "Rhapsody of Fire" = "power metal sinfónico"
-"Masterplan" = "power metal"
+"Masterplan" = { estilo = "power metal", mbid = "bd496eba-155e-49ba-9a92-56e3fdfd1ea2" }
 "Rata Blanca" = "heavy metal"
-"White Lion" = "glam metal"
+# La que gira hoy: setlist.fm la tiene como "Mike Tramp's White Lion".
+"White Lion" = { estilo = "glam metal", mbid = "ebb49265-3075-4a82-8cc5-98ff748eb93d", pais = "US", escuchar = "https://open.spotify.com/artist/3nLYJvqbEzs5kg2TlprxIG" }
 "Mägo de Oz" = "folk metal"
 "Saurom" = "folk metal"
-"Equilibrium" = "folk metal"
+"Equilibrium" = { estilo = "folk metal", mbid = "43dc147b-a289-4e64-b115-6b86f9e47de9" }
 
 # Sinfónico, gótico, prog
-"Epica" = "metal sinfónico"
+"Epica" = { estilo = "metal sinfónico", mbid = "21985b14-1b0d-44fe-b357-310b29bba510" }
 "Within Temptation" = "metal sinfónico"
 "Tarja" = "metal sinfónico"
 "Floor Jansen" = "metal sinfónico"
@@ -84,7 +86,7 @@ excluir = [
 "Royal Hunt" = "prog metal"
 
 # Doom, sludge, stoner
-"Clouds" = "doom metal"
+"Clouds" = { estilo = "doom metal", mbid = "ef0117f9-a023-405d-a3a4-d3701b17b8fb" }
 "Melvins" = { estilo = "sludge/stoner", alias = ["Levitation Chile"] }
 "Boris" = "sludge/drone"
 "Acid King" = "stoner/doom"
@@ -93,7 +95,7 @@ excluir = [
 "Mastodon" = "sludge/prog metal"
 
 # Moderno, core, industrial
-"Avatar" = "metal"
+"Avatar" = { estilo = "metal", mbid = "a8d77515-f7b7-4d71-9646-8446a3b2a341" }
 "Slipknot" = "nu metal"
 "Ill Niño" = "nu metal"
 "Motionless in White" = "metalcore"
@@ -101,7 +103,7 @@ excluir = [
 "Evergreen Terrace" = "metalcore"
 "Thrice" = "post-hardcore"
 "Till Lindemann" = "metal industrial"
-"Biohazard" = "hardcore/metal"
+"Biohazard" = { estilo = "hardcore/metal", mbid = "be5fe2ab-007c-4610-8d53-d81675d06a09" }
 "Agnostic Front" = "hardcore"
 "Madball" = "hardcore"
 "Angel Du$t" = "hardcore"
