@@ -59,7 +59,7 @@
    "cantidad": 10,
    "habitual": 10,
    "ultima_vez": "2026-12-27",
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   }
  },
  "avisos": []
