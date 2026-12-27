@@ -41,4 +41,6 @@ El paso a paso está en [PUBLICAR.md](PUBLICAR.md). Una vez publicado, el sitio 
 
 ## Créditos
 
+Mantenido por Pablo Ibacache y hecho con [Claude](https://claude.com/), porque tan trve no soy.
+
 Datos de bandas: [MusicBrainz](https://musicbrainz.org/) (CC0). Direcciones y metro: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL). Setlists: [setlist.fm](https://www.setlist.fm/). Tipografías Anton y UnifrakturMaguntia, SIL Open Font License (`estatico/fuentes/`).
