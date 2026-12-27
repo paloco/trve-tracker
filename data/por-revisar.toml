@@ -1,0 +1,94 @@
+# Shows por revisar. Cambia estado a "aprobado" o "descartado"; el robot respeta tu decisión.
+# Antes de aprobar puedes corregir nombre, fecha, recinto o estilo.
+# También puedes revisarlos uno por uno con: python3 -m trve revisar
+
+[[candidato]]
+clave = "lions-law-2027-01-29"
+estado = "pendiente"
+nombre = "Lion's Law"
+fecha = "2027-01-29"
+recinto = "epicentro"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "nothing-2027-03-03"
+estado = "pendiente"
+nombre = "Nothing"
+fecha = "2027-03-03"
+recinto = "epicentro"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "catharsis-2027-03-11"
+estado = "pendiente"
+nombre = "Catharsis"
+fecha = "2027-03-11"
+recinto = "rbx"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "aggressive-drop-fest-vol-3-confirma-el-regreso-de-bajoxtierr-2027-03-13"
+estado = "pendiente"
+nombre = "Aggressive Drop Fest Vol. 3 confirma el regreso de BAJOXTIERRA"
+fecha = "2027-03-13"
+recinto = "cariola"
+motivo = "Solo aparece en una nota de Rock Legacy"
+links = ["https://www.rocklegacy.cl/2026/12/06/cartelera-aggressive-drop-fest-vol-3-confirma-el-regreso-de-bajoxtierra/"]
+
+[[candidato]]
+clave = "pretty-boy-floyd-2027-03-24"
+estado = "pendiente"
+nombre = "Pretty Boy Floyd"
+fecha = "2027-03-24"
+recinto = "rbx"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "jet-2027-04-13"
+estado = "pendiente"
+nombre = "Jet"
+fecha = "2027-04-13"
+recinto = "cupula"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "we-are-one-2027-2027-04-14"
+estado = "pendiente"
+nombre = "WE ARE ONE 2027"
+fecha = "2027-04-14"
+recinto = "cariola"
+entradas = "https://www.passline.com/eventos/we-are-one-2027"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://chargola.cl/event/we-are-one-2027-130", "https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "the-cruel-intentions-nazty-gunz-loud-solution-2027-05-15"
+estado = "pendiente"
+nombre = "The Cruel Intentions + Nazty Gunz + Loud Solution"
+fecha = "2027-05-15"
+recinto = "ambar"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "la-dispute-zeta-2027-05-23"
+estado = "pendiente"
+nombre = "La Dispute + Zeta"
+fecha = "2027-05-23"
+recinto = "metronomo"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "hot-water-music-2027-06-23"
+estado = "pendiente"
+nombre = "Hot Water Music"
+fecha = "2027-06-23"
+recinto = "ambar"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]

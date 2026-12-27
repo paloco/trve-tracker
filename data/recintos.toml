@@ -1,0 +1,171 @@
+# Recintos. `santiago = false` sirve para reconocer shows de otras ciudades y dejarlos fuera.
+# Direcciones y metro: OpenStreetMap (© colaboradores, ODbL) y notas de prensa.
+# Si un dato no está confirmado se omite: el sitio muestra solo lo que sabemos.
+
+[cariola]
+nombre = "Teatro Cariola"
+direccion = "San Diego 246"
+comuna = "Santiago"
+metro = "Universidad de Chile"
+
+[rbx]
+nombre = "Sala RBX"
+alias = ["Club RBX", "RBX"]
+direccion = "Av. Vicuña Mackenna 1220"
+comuna = "Ñuñoa"
+metro = "Irarrázaval"
+
+[bar-rbx]
+nombre = "Bar RBX"
+direccion = "Av. Vicuña Mackenna 1220"
+comuna = "Ñuñoa"
+metro = "Irarrázaval"
+
+[coliseo]
+nombre = "Teatro Coliseo"
+direccion = "Nataniel Cox 59"
+comuna = "Santiago"
+metro = "La Moneda"
+
+[caupolican]
+nombre = "Teatro Caupolicán"
+direccion = "San Diego 850"
+comuna = "Santiago"
+metro = "Parque Almagro"
+
+[santander-arena]
+nombre = "Santander Arena"
+alias = ["Movistar Arena"]
+direccion = "Av. Beaucheff 1204, Parque O'Higgins"
+comuna = "Santiago"
+metro = "Parque O'Higgins"
+
+[cupula]
+nombre = "Teatro La Cúpula"
+alias = ["Cúpula Parque O'Higgins", "La Cúpula", "Teatro Cúpula"]
+direccion = "Parque O'Higgins"
+comuna = "Santiago"
+metro = "Rondizzoni"
+
+[metronomo]
+nombre = "Sala Metrónomo"
+direccion = "Ernesto Pinto Lagarrigue"
+comuna = "Recoleta"
+metro = "Baquedano"
+
+[ambar]
+nombre = "Club Ámbar"
+direccion = "Ernesto Pinto Lagarrigue 154"
+comuna = "Recoleta"
+metro = "Baquedano"
+
+[chocolate]
+nombre = "Club Chocolate"
+direccion = "Antonia López de Bello"
+comuna = "Recoleta"
+metro = "Baquedano"
+
+[blondie]
+nombre = "Blondie"
+direccion = "Av. Libertador Bernardo O'Higgins 2879"
+comuna = "Santiago"
+metro = "Unión Latinoamericana"
+
+[subterraneo]
+nombre = "Club Subterráneo"
+direccion = "Orrego Luco"
+comuna = "Providencia"
+metro = "Los Leones"
+
+[freedom]
+nombre = "Club Freedom"
+direccion = "Av. Recoleta 345"
+comuna = "Recoleta"
+
+[teleton]
+nombre = "Teatro Teletón"
+direccion = "Rosas 1531"
+comuna = "Santiago"
+metro = "Santa Ana"
+
+[epicentro]
+nombre = "Epicentro"
+
+[club-hipico]
+nombre = "Club Hípico de Santiago"
+alias = ["Club Hípico"]
+direccion = "Av. Blanco Encalada 2540"
+comuna = "Santiago"
+
+[estadio-nacional]
+nombre = "Estadio Nacional"
+alias = ["Parque Estadio Nacional"]
+direccion = "Av. Grecia 2001"
+comuna = "Ñuñoa"
+metro = "Estadio Nacional"
+
+[estadio-la-florida]
+nombre = "Estadio Bicentenario La Florida"
+alias = ["Estadio Bicentenario de La Florida"]
+direccion = "Enrique Olivares 1003"
+comuna = "La Florida"
+
+[parque-cerrillos]
+nombre = "Parque Cerrillos"
+alias = ["Parque Bicentenario de Cerrillos", "Parque Bicentenario Cerrillos"]
+comuna = "Cerrillos"
+metro = "Cerrillos"
+
+[santa-laura]
+nombre = "Estadio Santa Laura"
+comuna = "Independencia"
+
+[bar-de-rene]
+nombre = "Bar de René"
+
+[teatro-roma]
+nombre = "Teatro Roma"
+
+[basel]
+nombre = "Basel Venue"
+
+# --- Fuera de Santiago ---
+
+[bodeguita-nicanor]
+nombre = "La Bodeguita de Nicanor"
+alias = ["Bodeguita de Nicanor"]
+santiago = false
+
+[havana-club]
+nombre = "Havana Club"
+santiago = false
+
+[trotamundos]
+nombre = "Trotamundos"
+alias = ["Trotamundos Valparaíso", "Trotamundos Quilpué"]
+santiago = false
+
+[teatro-san-martin]
+nombre = "Teatro San Martín"
+santiago = false
+
+[municipal-valparaiso]
+nombre = "Teatro Municipal de Valparaíso"
+santiago = false
+
+[doce-lunas]
+nombre = "12 Lunas Restobar"
+santiago = false
+
+[teatro-del-lago]
+nombre = "Teatro del Lago"
+santiago = false
+
+[teatro-udec]
+nombre = "Teatro Universidad de Concepción"
+santiago = false
+
+[monticello]
+nombre = "Gran Arena Monticello"
+alias = ["Monticello"]
+santiago = false

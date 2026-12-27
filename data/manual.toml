@@ -1,0 +1,18 @@
+# Lo que se agrega o corrige a mano. Manda sobre todas las fuentes.
+#
+# [[tocata]]
+# nombre   = "Banda A + Banda B + Banda C"
+# fecha    = 2027-01-30
+# hora     = "20:00"            # opcional
+# hora_tipo = "puertas"         # opcional: puertas | empieza
+# recinto  = "rbx"              # clave de recintos.toml, o el nombre del lugar si es nuevo
+# estilo   = "death metal"
+# precio   = 8500               # opcional
+# entradas = "https://..."      # opcional
+# url      = "https://..."      # dónde se anunció
+# fuente   = "Instagram de la banda"
+# local    = true
+#
+# [[correccion]]
+# id     = "hellripper-2027-01-20"   # el final de la dirección de la página del concierto
+# estado = "cancelado"               # cualquier campo: fecha, hora, precio, estado, aviso...

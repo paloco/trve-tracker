@@ -1,0 +1,48 @@
+# Un webzine por bloque. Para sumar otro basta con su nombre y su RSS.
+#   solo_metal  = todo lo que publica es metal
+#   generalista = solo se leen notas que digan metal, hardcore, doom, etc.
+#   paginas     = tope de páginas en una carga histórica
+#   tocata      = descripción corta para la página de Fuentes
+
+["The Pichangas"]
+sitio = "https://www.thepichangas.com/"
+rss = ["https://www.thepichangas.com/feed/"]
+paginas = 1       # pide 10 segundos entre visitas
+solo_metal = true
+tocata = "Ultra Heavy Metal Webzine From Hell. Noticias, reseñas y mala leche desde Chile."
+
+["PowerOfMetal.cl"]
+sitio = "https://powerofmetal.cl/"
+rss = ["https://powerofmetal.cl/feed/"]
+solo_metal = true
+tocata = "Metal a tiempo completo, con harto espacio para las bandas nacionales."
+
+["Rock Legacy"]
+sitio = "https://www.rocklegacy.cl/"
+rss = ["https://www.rocklegacy.cl/category/cartelera/feed/"]
+generalista = true
+tocata = "Webzine autogestionado. Su sección Cartelera es de las pocas que cubre tocatas locales."
+
+["Rock a la Vena"]
+sitio = "https://www.rockalavena.cl/"
+rss = ["https://www.rockalavena.cl/feed/"]
+generalista = true
+tocata = "Noticias, conciertos y entretenimiento."
+
+["iRock"]
+sitio = "https://www.irock.cl/"
+rss = ["https://www.irock.cl/category/conciertos/feed/"]
+generalista = true
+tocata = "Noticias, entrevistas y conciertos de rock y metal."
+
+["Futuro"]
+sitio = "https://www.futuro.cl/"
+rss = ["https://www.futuro.cl/feed/"]
+generalista = true
+tocata = "La radio del rock."
+
+["Blaster"]
+sitio = "https://www.blaster.cl/"
+rss = ["https://www.blaster.cl/category/conciertos/feed/"]
+generalista = true
+tocata = "Música, cómics y anime, con ojo para el under."

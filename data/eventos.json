@@ -1,0 +1,3152 @@
+[
+ {
+  "titulo": "Necrosis",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Necrosis"
+  ],
+  "fecha": "2027-01-08",
+  "hora": "19:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "thrash metal",
+  "local": true,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/necrosis-the-search-tour",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/necrosis-the-search-tour-125",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "necrosis-2027-01-08",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Critical Fear",
+  "bajada": null,
+  "con": [
+   "bandas nacionales"
+  ],
+  "bandas": [
+   "Critical Fear"
+  ],
+  "fecha": "2027-01-10",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "bar-rbx",
+  "recinto_texto": "Bar RBX",
+  "estilo": "thrash metal",
+  "local": false,
+  "precio": 5000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/critical-fear-en-chile",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/critical-fear-debutara-en-chile-junto-a-cuatro-exponentes-del-metal-chileno/",
+    "publicado": "2026-12-17"
+   }
+  ],
+  "id": "critical-fear-2027-01-10",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-17",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Avatar",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Avatar"
+  ],
+  "fecha": "2027-01-15",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/avatar",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/avatar-118",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "avatar-2027-01-15",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Geoff Tate",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Geoff Tate"
+  ],
+  "fecha": "2027-01-16",
+  "hora": "21:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "heavy/prog metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/geoff-tate-operation-mindcrime-the-final-chapter",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/geoff-tate-operation-mindcrime-the-final-chapter-107",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "geoff-tate-2027-01-16",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Rush",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Rush"
+  ],
+  "fecha": "2027-01-17",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "estadio-la-florida",
+  "recinto_texto": "Estadio Bicentenario La Florida",
+  "estilo": "rock progresivo",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "rush-2027-01-17",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T201520Z"
+ },
+ {
+  "titulo": "Hellripper",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Hellripper"
+  ],
+  "fecha": "2027-01-20",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "black/speed metal",
+  "local": false,
+  "precio": 32000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/hellripper",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/hellripper-94",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "hellripper-2027-01-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Levitation Chile",
+  "bajada": "Melvins, Osees, Boris y más",
+  "con": [],
+  "bandas": [
+   "Melvins",
+   "Boris"
+  ],
+  "fecha": "2027-01-21",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "coliseo",
+  "recinto_texto": "Teatro Coliseo",
+  "estilo": "sludge/stoner",
+  "local": false,
+  "precio": 40250,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/levitation-chile",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/levitation-chile",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "levitation-chile-2027-01-21",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Blaze Bayley",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Blaze Bayley"
+  ],
+  "fecha": "2027-01-22",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "metronomo",
+  "recinto_texto": "Sala Metrónomo",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "blaze-bayley-2027-01-22",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Uli Jon Roth",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Uli Jon Roth"
+  ],
+  "fecha": "2027-01-24",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "hard rock neoclásico",
+  "local": false,
+  "precio": 35000,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/uli-jon-roth",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/uli-jon-roth-140",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/uli-jon-roth-llegara-a-chile-en-enero-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=uli-jon-roth-llegara-a-chile-en-enero-de-2027",
+    "publicado": "2026-11-02"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/uli-jon-roth-legendario-exguitarrista-de-scorpions-llegara-a-chile-en-enero-de-2027/",
+    "publicado": "2026-11-03"
+   }
+  ],
+  "id": "uli-jon-roth-2027-01-24",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-02",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Evergreen Terrace",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Evergreen Terrace"
+  ],
+  "fecha": "2027-01-26",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "ambar",
+  "recinto_texto": "Club Ámbar",
+  "estilo": "metalcore",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "evergreen-terrace-2027-01-26",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Urgehal",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Urgehal"
+  ],
+  "fecha": "2027-01-28",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "black metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "urgehal-2027-01-28",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Clouds",
+  "bajada": null,
+  "con": [
+   "Mar de Grises",
+   "Call ov the Void"
+  ],
+  "bandas": [
+   "Clouds",
+   "Mar de Grises"
+  ],
+  "fecha": "2027-01-30",
+  "hora": "19:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "doom metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/clouds-y-mar-de-grises",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/clouds-y-mar-de-grises-147",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/clouds-debuta-en-chile-llegara-en-enero-de-2027-junto-a-call-ov-the-void/?utm_source=rss&utm_medium=rss&utm_campaign=clouds-debuta-en-chile-llegara-en-enero-de-2027-junto-a-call-ov-the-void",
+    "publicado": "2026-11-16"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/clouds-debutara-en-chile-con-dos-conciertos-en-enero-de-2027/",
+    "publicado": "2026-11-19"
+   }
+  ],
+  "id": "clouds-2027-01-30",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-16",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "D'espairsRay",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "D'espairsRay"
+  ],
+  "fecha": "2027-02-04",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "coliseo",
+  "recinto_texto": "Teatro Coliseo",
+  "estilo": "metal japonés",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "despairsray-2027-02-04",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "A Skylit Drive",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "A Skylit Drive"
+  ],
+  "fecha": "2027-02-09",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "post-hardcore",
+  "local": false,
+  "precio": 29000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/a-skylit-drive",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/a-skylit-drive-145",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "a-skylit-drive-2027-02-09",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Biohazard",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Biohazard"
+  ],
+  "fecha": "2027-02-11",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "hardcore/metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/biohazzard",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/biohazard-143",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "biohazard-2027-02-11",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Chargola Fuckingfest",
+  "bajada": null,
+  "con": [
+   "Hirax",
+   "Dangerous",
+   "Terror Society",
+   "Chaotic Bastard",
+   "Above/Below",
+   "Inkisitor"
+  ],
+  "bandas": [
+   "Hirax"
+  ],
+  "fecha": "2027-02-13",
+  "hora": "17:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "thrash metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/hirax-chargola-fucking-fest",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/hirax-chargola-fucking-fest-137",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "chargola-fuckingfest-2027-02-13",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Alcest",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Alcest"
+  ],
+  "fecha": "2027-02-15",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "blackgaze",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/alcest",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/alcest-112",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "alcest-2027-02-15",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Saor",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Saor"
+  ],
+  "fecha": "2027-02-24",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "black metal atmosférico",
+  "local": false,
+  "precio": 28000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/saor",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/saor-149",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/saor-debutara-en-chile-con-un-show-especial-dedicado-a-roots-y-aura/",
+    "publicado": "2026-10-27"
+   }
+  ],
+  "id": "saor-2027-02-24",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-27",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Eleine",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Eleine"
+  ],
+  "fecha": "2027-02-25",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "metal sinfónico",
+  "local": false,
+  "precio": 25000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/eleine-en-sala-rbx",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/eleine-en-sala-rbx-117",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "eleine-2027-02-25",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Antimatter",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Antimatter"
+  ],
+  "fecha": "2027-02-25",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "epicentro",
+  "recinto_texto": "Epicentro",
+  "estilo": "rock/metal atmosférico",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "antimatter-2027-02-25",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Cavalera",
+  "bajada": "Chaos A.D.",
+  "con": [],
+  "bandas": [
+   "Cavalera"
+  ],
+  "fecha": "2027-03-04",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "thrash metal",
+  "local": false,
+  "precio": 69000,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/cavalera-chaos-en-chile",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/cavalera-chaos-en-chile",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "cavalera-2027-03-04",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Nick Oliveri",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Nick Oliveri"
+  ],
+  "fecha": "2027-03-04",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "stoner/punk",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/nick-oliveri-llega-a-santiago-con-lo-mejor-de-quotsa-y-kyuss/?utm_source=rss&utm_medium=rss&utm_campaign=nick-oliveri-llega-a-santiago-con-lo-mejor-de-quotsa-y-kyuss",
+    "publicado": "2026-12-08"
+   }
+  ],
+  "id": "nick-oliveri-2027-03-04",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-08",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Epica",
+  "bajada": null,
+  "con": [
+   "Rhapsody"
+  ],
+  "bandas": [
+   "Epica",
+   "Rhapsody"
+  ],
+  "fecha": "2027-03-06",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "santander-arena",
+  "recinto_texto": "Santander Arena",
+  "estilo": "metal sinfónico",
+  "local": false,
+  "precio": 33350,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/epica-rhapsody",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/epica-rhapsody",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/06/epica-y-rhapsody-llegan-al-movistar.html",
+    "publicado": "2026-06-01"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/epica-auncia-a-jorgen-munkeby-de-shining-como-invitado-especial-para-su-concierto-en-chile/",
+    "publicado": "2026-11-05"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/jorgen-munkeb-se-suma-como-invitado-al-concierto-de-epica-y-rhapsody-en-chile/?utm_source=rss&utm_medium=rss&utm_campaign=jorgen-munkeb-se-suma-como-invitado-al-concierto-de-epica-y-rhapsody-en-chile",
+    "publicado": "2026-11-05"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/rhapsody-of-fire-y-masterplan-juntos-en-chile-dos-gigantes-del-power-metal-llegaran-a-blondie-en-mayo-de-2027/",
+    "publicado": "2026-11-11"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/alissa-white-gluz-se-suma-a-epica-y-rhapsody-para-su-concierto-en-chile/",
+    "publicado": "2026-11-28"
+   }
+  ],
+  "id": "epica-2027-03-06",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-06-01",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Motionless in White",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Motionless in White"
+  ],
+  "fecha": "2027-03-07",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "metalcore",
+  "local": false,
+  "precio": 57500,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/motionless-in-white",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/motionless-in-white",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/10/comienza-la-venta-general-de-entradas.html",
+    "publicado": "2026-10-01"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/motionless-in-white-regresa-a-chile-en-marzo-de-2027-para-presentar-su-nuevo-album/",
+    "publicado": "2026-10-27"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/motionless-in-white-regresa-a-chile-con-la-potencia-de-su-nuevo-album-decades/?utm_source=rss&utm_medium=rss&utm_campaign=motionless-in-white-regresa-a-chile-con-la-potencia-de-su-nuevo-album-decades",
+    "publicado": "2026-10-27"
+   }
+  ],
+  "id": "motionless-in-white-2027-03-07",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-01",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Angel Du$t",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Angel Du$t"
+  ],
+  "fecha": "2027-03-10",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "ambar",
+  "recinto_texto": "Club Ámbar",
+  "estilo": "hardcore",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": "+18",
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-angel-dut-llega-por-primera-vez-a-chile/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/19/cartelera-angel-dut-llega-por-primera-vez-a-chile/",
+    "publicado": "2026-12-19"
+   }
+  ],
+  "id": "angel-dust-2027-03-10",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-18",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "John Garcia",
+  "bajada": "Kyuss 40th Anniversary",
+  "con": [],
+  "bandas": [
+   "John Garcia"
+  ],
+  "fecha": "2027-03-11",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "metronomo",
+  "recinto_texto": "Sala Metrónomo",
+  "estilo": "stoner",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/john-garcia-celebra-los-40-anos-de-kyuss-en-sala-metronomo/?utm_source=rss&utm_medium=rss&utm_campaign=john-garcia-celebra-los-40-anos-de-kyuss-en-sala-metronomo",
+    "publicado": "2026-09-29"
+   }
+  ],
+  "id": "john-garcia-2027-03-11",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-09-29",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Overkill",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Overkill"
+  ],
+  "fecha": "2027-03-12",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "thrash metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/overkill",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/overkill-135",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/overkill-regresa-a-chile-con-tres-conciertos-rancagua-valparaiso-y-santiago/?utm_source=rss&utm_medium=rss&utm_campaign=overkill-regresa-a-chile-con-tres-conciertos-rancagua-valparaiso-y-santiago",
+    "publicado": "2026-10-22"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/overkill-anuncia-tres-conciertos-en-chile-para-marzo-de-2027-rancagua-valparaiso-y-santiago/",
+    "publicado": "2026-10-23"
+   }
+  ],
+  "id": "overkill-2027-03-12",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-22",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Sabïre",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Sabïre"
+  ],
+  "fecha": "2027-03-14",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": 28000,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/sabire",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/sabire-131",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/el-heavy-metal-de-sabire-llegara-por-primera-vez-a-chile-en-marzo/?utm_source=rss&utm_medium=rss&utm_campaign=el-heavy-metal-de-sabire-llegara-por-primera-vez-a-chile-en-marzo",
+    "publicado": "2026-10-16"
+   }
+  ],
+  "id": "sabire-2027-03-14",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-16",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Mägo de Oz",
+  "bajada": "día 1",
+  "con": [],
+  "bandas": [
+   "Mägo de Oz"
+  ],
+  "fecha": "2027-03-19",
+  "hora": "19:30",
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "folk metal",
+  "local": false,
+  "precio": 40250,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/evento/mago-de-oz-teatro-caupolican-mar-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/evento/mago-de-oz-teatro-caupolican-mar-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "mago-de-oz-2027-03-19",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 1,
+  "modificado": "20261227T200544Z"
+ },
+ {
+  "titulo": "Arch Enemy",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Arch Enemy"
+  ],
+  "fecha": "2027-03-20",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "death metal melódico",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/arch-enemy",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/arch-enemy-150",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/arch-enemy-confirma-regreso-a-chile-santiago-y-concepcion/?utm_source=rss&utm_medium=rss&utm_campaign=arch-enemy-confirma-regreso-a-chile-santiago-y-concepcion",
+    "publicado": "2026-11-24"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-arch-enemy-regresa-a-chile-con-lauren-hart-teatro-cariola-y-havana-club-concepcion-en-2027/",
+    "publicado": "2026-11-25"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/11/27/cartelera-arch-enemy-regresa-a-chile-con-lauren-hart-teatro-cariola-y-havana-club-concepcion-en-2027/",
+    "publicado": "2026-11-27"
+   }
+  ],
+  "id": "arch-enemy-2027-03-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-24",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Mägo de Oz",
+  "bajada": "día 2",
+  "con": [],
+  "bandas": [
+   "Mägo de Oz"
+  ],
+  "fecha": "2027-03-20",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "folk metal",
+  "local": false,
+  "precio": 40250,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/evento/mago-de-oz-teatro-caupolican-mar-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/evento/mago-de-oz-teatro-caupolican-mar-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "mago-de-oz-2027-03-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 1,
+  "modificado": "20261227T200544Z"
+ },
+ {
+  "titulo": "Jelusick",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Jelusick"
+  ],
+  "fecha": "2027-03-20",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "subterraneo",
+  "recinto_texto": "Club Subterráneo",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": 22400,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://ticketplus.cl/events/jelusick-sabado-20-marzo-club-subterraneo",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-dino-jelusick-debuta-en-chile-con-su-proyecto-solista/",
+    "publicado": "2026-12-16"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/17/cartelera-dino-jelusick-debuta-en-chile-con-su-proyecto-solista/",
+    "publicado": "2026-12-17"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/dino-jelusick-debutara-en-chile-con-su-proyecto-solista-en-marzo-de-2027/",
+    "publicado": "2026-12-18"
+   }
+  ],
+  "id": "jelusick-2027-03-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-16",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Acid King",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Acid King"
+  ],
+  "fecha": "2027-03-23",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "ambar",
+  "recinto_texto": "Club Ámbar",
+  "estilo": "stoner/doom",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "acid-king-2027-03-23",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Edu Falaschi",
+  "bajada": "Rebirth of Shadows",
+  "con": [],
+  "bandas": [
+   "Edu Falaschi"
+  ],
+  "fecha": "2027-03-25",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "power metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "edu-falaschi-2027-03-25",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Vomitory",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Vomitory"
+  ],
+  "fecha": "2027-03-26",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "death metal",
+  "local": false,
+  "precio": 35000,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/vomitory",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/vomitory-136",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/vomitory-vuelve-a-chile-en-marzo-de-2027-con-su-nuevo-album-in-death-throes/?utm_source=rss&utm_medium=rss&utm_campaign=vomitory-vuelve-a-chile-en-marzo-de-2027-con-su-nuevo-album-in-death-throes",
+    "publicado": "2026-10-22"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-blasfemador-ignominia-y-cadaverous-incarnate-completan-el-cartel-de-vomitory-en-chile/",
+    "publicado": "2026-12-14"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/15/cartelera-blasfemador-ignominia-y-cadaverous-incarnate-completan-el-cartel-de-vomitory-en-chile/",
+    "publicado": "2026-12-15"
+   }
+  ],
+  "id": "vomitory-2027-03-26",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-22",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Slash",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Slash"
+  ],
+  "fecha": "2027-04-02",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "hard rock",
+  "local": false,
+  "precio": 59000,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/slash-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/slash-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "slash-2027-04-02",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T201520Z"
+ },
+ {
+  "titulo": "Jesucristo Metalstar",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Jesucristo Metalstar"
+  ],
+  "fecha": "2027-04-10",
+  "hora": "18:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "ópera metal",
+  "local": true,
+  "precio": 16000,
+  "cargo": true,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/jesucristo-metalstar-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/jesucristo-metalstar-2027-156",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/jesucristo-metalstar-celebrara-23-anos-con-una-unica-funcion-en-el-teatro-cariola/?utm_source=rss&utm_medium=rss&utm_campaign=jesucristo-metalstar-celebrara-23-anos-con-una-unica-funcion-en-el-teatro-cariola",
+    "publicado": "2026-12-14"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-jesucristo-metalstar-celebra-23-anos-con-una-unica-funcion-en-el-teatro-cariola-en-2027/",
+    "publicado": "2026-12-14"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/15/cartelera-jesucristo-metalstar-celebra-23-anos-con-una-unica-funcion-en-el-teatro-cariola-en-2027/",
+    "publicado": "2026-12-15"
+   }
+  ],
+  "id": "jesucristo-metalstar-2027-04-10",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-14",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Deep Purple",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Deep Purple"
+  ],
+  "fecha": "2027-04-15",
+  "hora": "21:00",
+  "hora_tipo": "publicada",
+  "recinto": "santander-arena",
+  "recinto_texto": "Santander Arena",
+  "estilo": "hard rock",
+  "local": false,
+  "precio": 40250,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/deep-purple",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/deep-purple",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "deep-purple-2027-04-15",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T201520Z"
+ },
+ {
+  "titulo": "Lacuna Coil",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Lacuna Coil"
+  ],
+  "fecha": "2027-04-17",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "metal gótico",
+  "local": false,
+  "precio": 38000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/lacuna-coil",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/lacuna-coil-157",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/lacuna-coil-confirma-su-regreso-a-chile-el-2027-con-su-fragile-world-tour/",
+    "publicado": "2026-12-11"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-lacuna-coil-regresa-a-chile-con-fragile-world-tour/",
+    "publicado": "2026-12-11"
+   }
+  ],
+  "id": "lacuna-coil-2027-04-17",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-11",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Saurom",
+  "bajada": "XXX Aniversario",
+  "con": [],
+  "bandas": [
+   "Saurom"
+  ],
+  "fecha": "2027-04-17",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "coliseo",
+  "recinto_texto": "Teatro Coliseo",
+  "estilo": "folk metal",
+  "local": false,
+  "precio": 34500,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/evento/saurom-2026",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/evento/saurom-2026",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "saurom-2027-04-17",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 1,
+  "modificado": "20261227T200544Z"
+ },
+ {
+  "titulo": "Habak",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Habak"
+  ],
+  "fecha": "2027-04-17",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "crust/hardcore",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "habak-2027-04-17",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Europe",
+  "bajada": null,
+  "con": [
+   "Jayler"
+  ],
+  "bandas": [
+   "Europe"
+  ],
+  "fecha": "2027-04-18",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "santander-arena",
+  "recinto_texto": "Santander Arena",
+  "estilo": "hard rock",
+  "local": false,
+  "precio": 56350,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/europe",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/europe",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/the-final-countdown-europe-confirma.html",
+    "publicado": "2026-11-01"
+   }
+  ],
+  "id": "europe-2027-04-18",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-01",
+  "secuencia": 0,
+  "modificado": "20261227T201520Z"
+ },
+ {
+  "titulo": "Kanonenfieber",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Kanonenfieber"
+  ],
+  "fecha": "2027-04-20",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "black/death metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/kanonenfieber",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/kanonenfieber-128",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/uniformes-historia-y-metal-kanonenfieber-vuelven-a-chile/?utm_source=rss&utm_medium=rss&utm_campaign=uniformes-historia-y-metal-kanonenfieber-vuelven-a-chile",
+    "publicado": "2026-10-06"
+   }
+  ],
+  "id": "kanonenfieber-2027-04-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-06",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Quiet Riot",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Quiet Riot"
+  ],
+  "fecha": "2027-04-20",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "teleton",
+  "recinto_texto": "Teatro Teletón",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "quiet-riot-2027-04-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Till Lindemann",
+  "bajada": "día 1",
+  "con": [],
+  "bandas": [
+   "Till Lindemann"
+  ],
+  "fecha": "2027-04-20",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "metal industrial",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/till-lindemann-confirma-concierto-para-el-2027/?utm_source=rss&utm_medium=rss&utm_campaign=till-lindemann-confirma-concierto-para-el-2027",
+    "publicado": "2026-11-10"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/por-exito-de-ventas-till-lindemann-anuncia-segundo-concierto-en-santiago/?utm_source=rss&utm_medium=rss&utm_campaign=por-exito-de-ventas-till-lindemann-anuncia-segundo-concierto-en-santiago",
+    "publicado": "2026-11-23"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-por-exito-de-ventas-till-lindemann-anuncia-segundo-show-en-santiago-chile/",
+    "publicado": "2026-11-23"
+   }
+  ],
+  "id": "till-lindemann-2027-04-20",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-10",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Till Lindemann",
+  "bajada": "día 2",
+  "con": [],
+  "bandas": [
+   "Till Lindemann"
+  ],
+  "fecha": "2027-04-21",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "metal industrial",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/por-exito-de-ventas-till-lindemann-anuncia-segundo-concierto-en-santiago/?utm_source=rss&utm_medium=rss&utm_campaign=por-exito-de-ventas-till-lindemann-anuncia-segundo-concierto-en-santiago",
+    "publicado": "2026-11-23"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-por-exito-de-ventas-till-lindemann-anuncia-segundo-show-en-santiago-chile/",
+    "publicado": "2026-11-23"
+   }
+  ],
+  "id": "till-lindemann-2027-04-21",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-23",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Floor Jansen",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Floor Jansen"
+  ],
+  "fecha": "2027-04-22",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "coliseo",
+  "recinto_texto": "Teatro Coliseo",
+  "estilo": "metal sinfónico",
+  "local": false,
+  "precio": 51750,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/floor-jansen",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/floor-jansen",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "floor-jansen-2027-04-22",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 1,
+  "modificado": "20261227T200544Z"
+ },
+ {
+  "titulo": "Hammerfall",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "HammerFall"
+  ],
+  "fecha": "2027-04-22",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "power metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/hammerfall",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/hammerfall-126",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/hammerfall-regresa-a-chile-con-show-en-el-teatro-cariola/?utm_source=rss&utm_medium=rss&utm_campaign=hammerfall-regresa-a-chile-con-show-en-el-teatro-cariola",
+    "publicado": "2026-09-29"
+   }
+  ],
+  "id": "hammerfall-2027-04-22",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-09-29",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Emperor",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Emperor"
+  ],
+  "fecha": "2027-04-23",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "black metal",
+  "local": false,
+  "precio": 51750,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/emperor",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/emperor",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/emperor-regresa-a-chile-junto-a-faust-y-mortiis-para-un-show-especial-en-teatro-caupolican/?utm_source=rss&utm_medium=rss&utm_campaign=emperor-regresa-a-chile-junto-a-faust-y-mortiis-para-un-show-especial-en-teatro-caupolican",
+    "publicado": "2026-09-29"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/nox-terror-abrira-concierto-de-emperor-en-chile/?utm_source=rss&utm_medium=rss&utm_campaign=nox-terror-abrira-concierto-de-emperor-en-chile",
+    "publicado": "2026-11-04"
+   }
+  ],
+  "id": "emperor-2027-04-23",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-09-29",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Beast in Black",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Beast in Black"
+  ],
+  "fecha": "2027-04-25",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "freedom",
+  "recinto_texto": "Club Freedom",
+  "estilo": "power metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/beast-in-black-confirma-su-regreso-a-chile-para-abril-de-2027/",
+    "publicado": "2026-12-10"
+   }
+  ],
+  "id": "beast-in-black-2027-04-25",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-10",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "KK's Priest",
+  "bajada": null,
+  "con": [
+   "Metal Church",
+   "Tailgunner"
+  ],
+  "bandas": [
+   "KK's Priest",
+   "Metal Church"
+  ],
+  "fecha": "2027-04-28",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": 56350,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/evento/kks-priest-teatro-caupolican-abr-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/kks-priest-en-teatro-caupolican-121",
+    "publicado": null
+   },
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/evento/kks-priest-teatro-caupolican-abr-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/metal-church-se-suma-al-debut-de-kks-priest-en-chile-junto-a-tailgunner/",
+    "publicado": "2026-12-10"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-metal-church-se-suma-al-debut-de-kks-priest-en-chile/",
+    "publicado": "2026-12-10"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/10/cartelera-metal-church-se-suma-al-debut-de-kks-priest-en-chile/",
+    "publicado": "2026-12-10"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/metal-church-se-une-al-concierto-de-kks-priest-en-chile/?utm_source=rss&utm_medium=rss&utm_campaign=metal-church-se-une-al-concierto-de-kks-priest-en-chile",
+    "publicado": "2026-12-11"
+   }
+  ],
+  "id": "kks-priest-2027-04-28",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-10",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "King Diamond",
+  "bajada": null,
+  "con": [
+   "Amon Amarth"
+  ],
+  "bandas": [
+   "King Diamond",
+   "Amon Amarth"
+  ],
+  "fecha": "2027-04-29",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "santander-arena",
+  "recinto_texto": "Santander Arena",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": 51750,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/king-diamond-amon-amarth-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/king-diamond-amon-amarth-en-santander-arena-165",
+    "publicado": null
+   },
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/king-diamond-amon-amarth-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/king-diamond-y-amon-amarth-regresan-a-chile-con-un-monumental-encuentro-del-metal-escandinavo/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/king-diamond-y-amon-amarth-llegan-juntos-a-chile-en-abril-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=king-diamond-y-amon-amarth-llegan-juntos-a-chile-en-abril-de-2027",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-king-diamond-y-amon-amarth-confirman-su-regreso-a-chile-con-un-gran-encuentro-del-metal-escandinavo-en-el-santander-arena/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "The Pichangas",
+    "url": "https://www.thepichangas.com/noticias/29-de-abril-de-2027-king-diamond-y-amon-amarth-en-chile/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/19/cartelera-king-diamond-y-amon-amarth-confirman-su-regreso-a-chile-con-un-gran-encuentro-del-metal-escandinavo-en-el-santander-arena/",
+    "publicado": "2026-12-19"
+   }
+  ],
+  "id": "king-diamond-2027-04-29",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-18",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "The Ocean Collective",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "The Ocean"
+  ],
+  "fecha": "2027-04-30",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "post/prog metal",
+  "local": false,
+  "precio": 42000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/the-ocean-collective",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/the-ocean-collective-161",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/?utm_source=rss&utm_medium=rss&utm_campaign=the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion",
+    "publicado": "2026-12-17"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/18/cartelera-the-ocean-collective-vuelve-a-chile-con-la-gira-expedition-iii-en-2027/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "The Pichangas",
+    "url": "https://www.thepichangas.com/noticias/the-ocean-collective-regresa-a-nuestro-pais-con-dos-fechas/",
+    "publicado": "2026-12-18"
+   }
+  ],
+  "id": "the-ocean-collective-2027-04-30",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-17",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Soen",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Soen"
+  ],
+  "fecha": "2027-05-02",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "teleton",
+  "recinto_texto": "Teatro Teletón",
+  "estilo": "prog metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "soen-2027-05-02",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Rhapsody of Fire",
+  "bajada": null,
+  "con": [
+   "Masterplan"
+  ],
+  "bandas": [
+   "Rhapsody of Fire",
+   "Masterplan"
+  ],
+  "fecha": "2027-05-05",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "blondie",
+  "recinto_texto": "Blondie",
+  "estilo": "power metal sinfónico",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/rhapsody-of-fire-y-masterplan-juntos-en-chile-dos-gigantes-del-power-metal-llegaran-a-blondie-en-mayo-de-2027/",
+    "publicado": "2026-11-11"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/rhapsody-of-fire-y-masterplan-regresan-a-chile-en-mayo-2027/?utm_source=rss&utm_medium=rss&utm_campaign=rhapsody-of-fire-y-masterplan-regresan-a-chile-en-mayo-2027",
+    "publicado": "2026-11-11"
+   }
+  ],
+  "id": "rhapsody-of-fire-2027-05-05",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-11",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Ill Niño",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Ill Niño"
+  ],
+  "fecha": "2027-05-22",
+  "hora": "21:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "nu metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://ticketplus.cl/events/ill-nino",
+  "horarios": [],
+  "estado": "reprogramado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/ill-nino-123",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/ill-nino-reprograma-su-gira.html",
+    "publicado": "2026-11-01"
+   }
+  ],
+  "id": "ill-nino-2027-05-22",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-01",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Epic Rock Fest III",
+  "bajada": null,
+  "con": [
+   "Agnostic Front",
+   "Madball",
+   "Candlebox",
+   "Avalanch"
+  ],
+  "bandas": [
+   "Agnostic Front",
+   "Madball"
+  ],
+  "fecha": "2027-05-22",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "club-hipico",
+  "recinto_texto": "Club Hípico de Santiago",
+  "estilo": "hardcore",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-el-heavy-metal-de-avalanch-regresa-a-chile-para-ser-parte-de-la-tercera-edicion-del-epic-rock-fest/",
+    "publicado": "2026-12-01"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/08/cartelera-madball-aterriza-en-epic-rock-fest-iii-con-not-your-kingdom-su-nuevo-album/",
+    "publicado": "2026-12-08"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-madball-aterriza-en-epic-rock-fest-iii-con-not-your-kingdom-su-nuevo-album/",
+    "publicado": "2026-12-10"
+   }
+  ],
+  "id": "epic-rock-fest-iii-2027-05-22",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-01",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Royal Hunt",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Royal Hunt"
+  ],
+  "fecha": "2027-05-29",
+  "hora": "19:00",
+  "hora_tipo": "publicada",
+  "recinto": "ambar",
+  "recinto_texto": "Club Ámbar",
+  "estilo": "prog metal",
+  "local": false,
+  "precio": 35000,
+  "cargo": true,
+  "edad": "+18",
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/la-historica-banda-danesa-royal-hunt-debutara-en-chile-en-mayo-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=la-historica-banda-danesa-royal-hunt-debutara-en-chile-en-mayo-de-2027",
+    "publicado": "2026-12-16"
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-royal-hunt-por-fin-debutara-en-chile/",
+    "publicado": "2026-12-16"
+   },
+   {
+    "nombre": "The Pichangas",
+    "url": "https://www.thepichangas.com/noticias/royal-hunt-debutara-en-chile-con-mark-boals-al-microfono/",
+    "publicado": "2026-12-16"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/17/cartelera-royal-hunt-por-fin-debutara-en-chile/",
+    "publicado": "2026-12-17"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/royal-hunt-confirma-su-esperado-debut-en-chile-para-mayo-de-2027/",
+    "publicado": "2026-12-18"
+   }
+  ],
+  "id": "royal-hunt-2027-05-29",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-16",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Tarja",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Tarja"
+  ],
+  "fecha": "2027-06-07",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "coliseo",
+  "recinto_texto": "Teatro Coliseo",
+  "estilo": "metal sinfónico",
+  "local": false,
+  "precio": 44850,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/tarja",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/tarja",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/la-voz-que-marco-una-era-del-metal.html",
+    "publicado": "2026-11-01"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/tarja-turunen-regresa-a-chile-para-presentar-frisson-noir-y-revivir-clasicos-de-nightwish/",
+    "publicado": "2026-11-10"
+   }
+  ],
+  "id": "tarja-2027-06-07",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-01",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Within Temptation",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Within Temptation"
+  ],
+  "fecha": "2027-06-10",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "metal sinfónico",
+  "local": false,
+  "precio": 51750,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/evento/within-temptation-junio-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/within-temptation-en-teatro-caupolican-153",
+    "publicado": null
+   },
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/evento/within-temptation-junio-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/within-temptation-regresa-a-chile-en-junio-de-2027-con-su-gira-through-fire-and-ashes/?utm_source=rss&utm_medium=rss&utm_campaign=within-temptation-regresa-a-chile-en-junio-de-2027-con-su-gira-through-fire-and-ashes",
+    "publicado": "2026-11-27"
+   }
+  ],
+  "id": "within-temptation-2027-06-10",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-27",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Equilibrium",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Equilibrium"
+  ],
+  "fecha": "2027-06-11",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "folk metal",
+  "local": false,
+  "precio": 29000,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/equilibrium",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/equilibrium-129",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "Blaster",
+    "url": "https://www.blaster.cl/2026/10/equilibrium-debutara-en-chile-en-junio-de-2027/",
+    "publicado": "2026-10-19"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/equilibrium-debutara-en-chile-en-junio-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=equilibrium-debutara-en-chile-en-junio-de-2027",
+    "publicado": "2026-11-02"
+   }
+  ],
+  "id": "equilibrium-2027-06-11",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-10-19",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Javier Zeta Domínguez",
+  "bajada": "Mägo de Oz Sinfónico",
+  "con": [],
+  "bandas": [
+   "Mägo de Oz"
+  ],
+  "fecha": "2027-06-12",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "folk metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/javier-zeta-dominguez-presentando-mago-de-oz-sinfonico",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/javier-zeta-dominguez-presentando-mago-de-oz-sinfonico-124",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "javier-zeta-dominguez-2027-06-12",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "The Iron Maidens",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "The Iron Maidens"
+  ],
+  "fecha": "2027-07-04",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "tributo a Iron Maiden",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "the-iron-maidens-2027-07-04",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Thrice",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Thrice"
+  ],
+  "fecha": "2027-07-27",
+  "hora": "19:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "post-hardcore",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/thrice-vuelve-a-chile",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/thrice-vuelve-a-chile-162",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-thrice-vuelve-a-chile-en-el-marco-de-su-nueva-gira-latinoamericana/",
+    "publicado": "2026-12-16"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/16/cartelera-thrice-vuelve-a-chile-en-el-marco-de-su-nueva-gira-latinoamericana/",
+    "publicado": "2026-12-16"
+   }
+  ],
+  "id": "thrice-2027-07-27",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-16",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "White Lion",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "White Lion"
+  ],
+  "fecha": "2027-08-31",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "coliseo",
+  "recinto_texto": "Teatro Coliseo",
+  "estilo": "glam metal",
+  "local": false,
+  "precio": 34500,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/white-lion-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/white-lion-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/white-lion-regresa-a-chile-tras-casi-20-anos-de-espera-con-su-gira-40-years-of-pride/?utm_source=rss&utm_medium=rss&utm_campaign=white-lion-regresa-a-chile-tras-casi-20-anos-de-espera-con-su-gira-40-years-of-pride",
+    "publicado": "2026-12-09"
+   }
+  ],
+  "id": "white-lion-2027-08-31",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-09",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Slipknot",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Slipknot"
+  ],
+  "fecha": "2027-09-12",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "estadio-nacional",
+  "recinto_texto": "Estadio Nacional",
+  "estilo": "nu metal",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": null,
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "slipknot-2027-09-12",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Omnium Gatherum",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Omnium Gatherum"
+  ],
+  "fecha": "2027-09-25",
+  "hora": "20:00",
+  "hora_tipo": "publicada",
+  "recinto": "rbx",
+  "recinto_texto": "Sala RBX",
+  "estilo": "death metal melódico",
+  "local": false,
+  "precio": 29000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/omnium-gatherum",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/omnium-gatherum-164",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-omnium-gatherum-confirma-su-debut-en-sala-rbx-en-2027/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "The Pichangas",
+    "url": "https://www.thepichangas.com/noticias/omnium-gatherum-debutara-en-chile-en-septiembre-2027/",
+    "publicado": "2026-12-18"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/19/cartelera-omnium-gatherum-confirma-su-debut-en-sala-rbx-para-2027/",
+    "publicado": "2026-12-19"
+   }
+  ],
+  "id": "omnium-gatherum-2027-09-25",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-12-18",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Power of Metal Fest III",
+  "bajada": null,
+  "con": [],
+  "bandas": [
+   "Power of Metal Fest"
+  ],
+  "fecha": "2027-10-09",
+  "hora": "19:00",
+  "hora_tipo": "publicada",
+  "recinto": "cariola",
+  "recinto_texto": "Teatro Cariola",
+  "estilo": "festival de metal",
+  "local": true,
+  "precio": 10000,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.passline.com/eventos/powerofmetal-3",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Chargola",
+    "url": "https://chargola.cl/event/powerofmetal-3-158",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/powerofmetal-cl-fest-iii-confirma-su-fecha-para-2027-y-anuncia-su-regreso-al-teatro-cariola/",
+    "publicado": "2026-11-30"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/vuelve-el-power-of-metal-fest-su-tercera-edicion-sera-en-el-cariola/?utm_source=rss&utm_medium=rss&utm_campaign=vuelve-el-power-of-metal-fest-su-tercera-edicion-sera-en-el-cariola",
+    "publicado": "2026-12-01"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/06/cartelera-power-of-metal-fest-3-ya-tiene-fecha-y-el-teatro-cariola-sera-la-sede/",
+    "publicado": "2026-12-06"
+   },
+   {
+    "nombre": "PowerOfMetal.cl",
+    "url": "https://powerofmetal.cl/power-of-metal-fest-iii-abre-su-preventa-early-bird-solo-100-entradas/",
+    "publicado": "2026-12-15"
+   },
+   {
+    "nombre": "The Pichangas",
+    "url": "https://www.thepichangas.com/noticias/power-of-metal-fest-3-fecha-confirmado-y-tickets-early-bird-disponibles/",
+    "publicado": "2026-12-15"
+   },
+   {
+    "nombre": "Rock Legacy",
+    "url": "https://www.rocklegacy.cl/2026/12/17/power-of-metal-fest-3-abre-su-preventa-early-bird-para-su-tercera-edicion-en-el-teatro-cariola/",
+    "publicado": "2026-12-17"
+   }
+  ],
+  "id": "power-of-metal-fest-iii-2027-10-09",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-30",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Faith No More",
+  "bajada": null,
+  "con": [
+   "Alice in Chains",
+   "Mastodon"
+  ],
+  "bandas": [
+   "Faith No More",
+   "Alice in Chains",
+   "Mastodon"
+  ],
+  "fecha": "2027-11-04",
+  "hora": null,
+  "hora_tipo": "publicada",
+  "recinto": "parque-cerrillos",
+  "recinto_texto": "Parque Cerrillos",
+  "estilo": "metal alternativo",
+  "local": false,
+  "precio": null,
+  "cargo": null,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/faith-no-more-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/faith-no-more-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/faith-no-more-confirma-su-esperado.html",
+    "publicado": "2026-11-01"
+   },
+   {
+    "nombre": "iRock",
+    "url": "https://www.irock.cl/faith-no-more-regresa-a-chile-junto-a-alice-in-chains-y-mastodon/?utm_source=rss&utm_medium=rss&utm_campaign=faith-no-more-regresa-a-chile-junto-a-alice-in-chains-y-mastodon",
+    "publicado": "2026-11-17"
+   }
+  ],
+  "id": "faith-no-more-2027-11-04",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": "2026-11-01",
+  "secuencia": 0,
+  "modificado": "20261227T195951Z"
+ },
+ {
+  "titulo": "Rata Blanca",
+  "bajada": "40 Años",
+  "con": [],
+  "bandas": [
+   "Rata Blanca"
+  ],
+  "fecha": "2027-11-27",
+  "hora": "20:30",
+  "hora_tipo": "publicada",
+  "recinto": "caupolican",
+  "recinto_texto": "Teatro Caupolicán",
+  "estilo": "heavy metal",
+  "local": false,
+  "precio": 36800,
+  "cargo": false,
+  "edad": null,
+  "entradas": "https://www.puntoticket.com/evento/rata-blanca-teatro-caupolican-nov-2027",
+  "horarios": [],
+  "estado": "confirmado",
+  "aviso": null,
+  "fuentes": [
+   {
+    "nombre": "Puntoticket",
+    "url": "https://www.puntoticket.com/evento/rata-blanca-teatro-caupolican-nov-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   }
+  ],
+  "id": "rata-blanca-2027-11-27",
+  "cambios": [],
+  "falta_desde": null,
+  "anunciado": null,
+  "secuencia": 1,
+  "modificado": "20261227T200544Z"
+ }
+]

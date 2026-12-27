@@ -1,0 +1,117 @@
+# Bandas que entran solas a la cartelera, con su estilo.
+#   "Banda" = "estilo"
+#   "Banda" = { estilo = "...", alias = ["..."], pais = "CL", escuchar = "https://...", mbid = "..." }
+# País, link para escuchar e identificador de MusicBrainz se completan en bandas-auto.json;
+# lo que se escriba aquí manda.
+
+# Nunca entran, aunque las vea una fuente.
+excluir = [
+  "Rossy War", "Jesucristo Superstar", "Destripando la Historia", "Día del Trabajador", "El Día de la X",
+  "Jack Johnson", "Foo Fighters", "Donavon Frankenreiter", "Wild Nothing", "Lebanon Hanover", "Lollapalooza",
+  "Pixies", "Jungle", "Gondwana", "Caifanes", "Dave Matthews Band", "Simple Plan", "Marc Martel", "Beth Gibbons",
+  "Él Mató a un Policía Motorizado", "Danny Seraphine", "Placebo", "Peter Hook", "Cabaret Voltaire", "Gang of Four",
+  "Clan of Xymox", "Geese", "Chelsea Wolfe", "Social Distortion", "Rick Wakeman", "Stewart Copeland", "David Cross",
+  "El Tri", "Centimillimental", "Gackt", "LM.C", "Angine de Poitrine", "Attaque 77", "Marky Ramone", "Soul Asylum",
+  "Wings of Freedom", "Deceits", "Mass of the Fermenting Dregs", "Plastic Tree", "Chicago", "Manuel García", "Los Jaivas",
+]
+
+[bandas]
+# Chile
+"Necrosis" = { estilo = "thrash metal", pais = "CL" }
+"Mar de Grises" = { estilo = "doom metal", pais = "CL" }
+"Criminal" = { estilo = "death/thrash metal", pais = "CL" }
+"Dorso" = { estilo = "thrash/prog metal", pais = "CL" }
+"Undercroft" = { estilo = "death metal", pais = "CL" }
+"Pentagram Chile" = { estilo = "death metal", pais = "CL", alias = ["Pentagram"] }
+"Invocation Spells" = { estilo = "black/thrash metal", pais = "CL" }
+"Kollosal Remains" = { estilo = "death metal", pais = "CL" }
+"Born in Saturn" = { estilo = "death metal", pais = "CL" }
+"Stigmatized" = { estilo = "death metal", pais = "CL" }
+"Blasart" = { estilo = "death metal", pais = "CL" }
+"Critical Defiance" = { estilo = "thrash metal", pais = "CL" }
+"Jesucristo Metalstar" = { estilo = "ópera metal", pais = "CL" }
+"Power of Metal Fest" = { estilo = "festival de metal", pais = "CL", alias = ["PowerofMetal", "Power of Metal"] }
+
+# Extremo
+"Hellripper" = "black/speed metal"
+"Urgehal" = "black metal"
+"Alcest" = "blackgaze"
+"Saor" = "black metal atmosférico"
+"Kanonenfieber" = "black/death metal"
+"Emperor" = "black metal"
+"Vomitory" = "death metal"
+"Omnium Gatherum" = "death metal melódico"
+"Amon Amarth" = "death metal melódico"
+"Arch Enemy" = "death metal melódico"
+"Cavalera" = { estilo = "thrash metal", alias = ["Cavalera Chaos A.D.", "Cavalera Conspiracy"] }
+
+# Thrash, speed, heavy, power
+"Critical Fear" = "thrash metal"
+"Overkill" = "thrash metal"
+"Hirax" = "thrash metal"
+"Sabïre" = "heavy metal"
+"King Diamond" = "heavy metal"
+"KK's Priest" = "heavy metal"
+"Metal Church" = "heavy/thrash metal"
+"Quiet Riot" = "heavy metal"
+"Blaze Bayley" = "heavy metal"
+"Geoff Tate" = "heavy/prog metal"
+"Uli Jon Roth" = "hard rock neoclásico"
+"The Iron Maidens" = "tributo a Iron Maiden"
+"Jelusick" = { estilo = "heavy metal", alias = ["Dino Jelusick"] }
+"Edu Falaschi" = "power metal"
+"HammerFall" = "power metal"
+"Beast in Black" = "power metal"
+"Rhapsody" = "power metal sinfónico"
+"Rhapsody of Fire" = "power metal sinfónico"
+"Masterplan" = "power metal"
+"Rata Blanca" = "heavy metal"
+"White Lion" = "glam metal"
+"Mägo de Oz" = "folk metal"
+"Saurom" = "folk metal"
+"Equilibrium" = "folk metal"
+
+# Sinfónico, gótico, prog
+"Epica" = "metal sinfónico"
+"Within Temptation" = "metal sinfónico"
+"Tarja" = "metal sinfónico"
+"Floor Jansen" = "metal sinfónico"
+"Eleine" = "metal sinfónico"
+"Lacuna Coil" = "metal gótico"
+"Antimatter" = "rock/metal atmosférico"
+"The Ocean" = { estilo = "post/prog metal", alias = ["The Ocean Collective"] }
+"Soen" = "prog metal"
+"Royal Hunt" = "prog metal"
+
+# Doom, sludge, stoner
+"Clouds" = "doom metal"
+"Melvins" = { estilo = "sludge/stoner", alias = ["Levitation Chile"] }
+"Boris" = "sludge/drone"
+"Acid King" = "stoner/doom"
+"Nick Oliveri" = "stoner/punk"
+"John Garcia" = "stoner"
+"Mastodon" = "sludge/prog metal"
+
+# Moderno, core, industrial
+"Avatar" = "metal"
+"Slipknot" = "nu metal"
+"Ill Niño" = "nu metal"
+"Motionless in White" = "metalcore"
+"A Skylit Drive" = "post-hardcore"
+"Evergreen Terrace" = "metalcore"
+"Thrice" = "post-hardcore"
+"Till Lindemann" = "metal industrial"
+"Biohazard" = "hardcore/metal"
+"Agnostic Front" = "hardcore"
+"Madball" = "hardcore"
+"Angel Du$t" = "hardcore"
+"Habak" = "crust/hardcore"
+"D'espairsRay" = "metal japonés"
+"Faith No More" = "metal alternativo"
+"Alice in Chains" = "grunge/metal"
+
+# Cercanos al metal, incluidos por decisión editorial
+"Deep Purple" = "hard rock"
+"Slash" = "hard rock"
+"Rush" = "rock progresivo"
+"Europe" = "hard rock"

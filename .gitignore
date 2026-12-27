@@ -1,0 +1,6 @@
+sitio/
+__pycache__/
+*.pyc
+.env
+mensaje-the-resistance.md
+.claude/

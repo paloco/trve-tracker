@@ -1,0 +1,6 @@
+# Dirección pública del sitio. En GitHub se completa sola al publicar; aquí solo hace falta
+# si usas un dominio propio, por ejemplo "https://trve-tracker.cl/".
+url = ""
+
+# Link al formulario de Google para "¿Falta una tocata?". Vacío = el botón no aparece.
+formulario = ""
