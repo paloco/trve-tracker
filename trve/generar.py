@@ -377,6 +377,7 @@ def pagina_fuentes(eventos, informe):
 <li><a href="https://musicbrainz.org/" target="_blank" rel="noopener">MusicBrainz</a>. Para no confundir a una banda con otra que se llama igual.</li>
 <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Direcciones y metro, © sus colaboradores.</li></ul>
 <h2>Cómo funciona</h2>
+<p>Hice trve-tracker para tener a mano mi propio calendario de conciertos. No busca ganar plata; ojalá también te sirva a ti.</p>
 <p>Un robot pasa una vez al día. Cuando dos fuentes dan fechas distintas, el show queda "Por confirmar" y te decimos quién dice qué. Lo que no sabemos, no lo inventamos.</p>
 {correcciones}
 <p>Tipografías: Anton y UnifrakturMaguntia, con licencia SIL Open Font.</p></main>
