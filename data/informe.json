@@ -35,7 +35,7 @@
    "cantidad": 10,
    "habitual": 10,
    "ultima_vez": "2026-12-27",
-   "error": null
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Rock a la Vena": {
    "cantidad": 10,
@@ -47,7 +47,7 @@
    "cantidad": 12,
    "habitual": 12,
    "ultima_vez": "2026-12-27",
-   "error": null
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "Futuro": {
    "cantidad": 10,
@@ -59,7 +59,7 @@
    "cantidad": 10,
    "habitual": 10,
    "ultima_vez": "2026-12-27",
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   }
  },
  "avisos": []

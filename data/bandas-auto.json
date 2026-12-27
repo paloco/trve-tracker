@@ -34,12 +34,18 @@
   "pais": "GB",
   "escuchar": "https://antimatteronline.bandcamp.com/"
  },
+ "Arch Enemy": {
+  "mbid": "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd",
+  "pais": "SE",
+  "escuchar": "https://archenemyofficial.bandcamp.com/"
+ },
  "Avatar": {},
  "Beast in Black": {
   "mbid": "bba23ba3-5f01-4b19-b57b-8ce3230573de",
   "pais": "FI",
   "escuchar": "https://beastinblack.bandcamp.com/"
  },
+ "Biohazard": {},
  "Blasart": {},
  "Blaze Bayley": {
   "mbid": "fa7dae50-95f8-434b-af06-c8cdb3c9471a",
@@ -52,6 +58,7 @@
   "escuchar": "https://boris.bandcamp.com/"
  },
  "Born in Saturn": {},
+ "Cavalera": {},
  "Clouds": {},
  "Criminal": {
   "mbid": "34dc3c84-5bfd-4850-b3f1-f9f4ad63d810",
@@ -63,22 +70,39 @@
   "pais": "CL",
   "escuchar": "https://criticaldefiance.bandcamp.com/"
  },
+ "Critical Fear": {
+  "mbid": "018a2d0e-eb03-4730-8ada-d177f7a37705",
+  "pais": "BR",
+  "escuchar": "https://criticalfear.bandcamp.com/"
+ },
  "D'espairsRay": {
   "mbid": "20fb6261-2468-4eb7-acfa-48bdd67929a6",
   "pais": "JP",
   "escuchar": "https://open.spotify.com/artist/0HxrabRgphgRhnAVitTCcz"
  },
+ "Deep Purple": {
+  "mbid": "79491354-3d83-40e3-9d8e-7592d58d790a",
+  "pais": "GB",
+  "escuchar": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+ },
  "Dorso": {
   "mbid": "30bccd97-7c35-4d45-8c93-f5168bec2767",
   "pais": "CL"
  },
+ "Edu Falaschi": {},
  "Eleine": {
   "mbid": "9647af11-93a4-40e8-81f9-b0f8975ab416",
   "pais": "SE",
   "escuchar": "https://eleine.bandcamp.com/"
  },
+ "Emperor": {},
  "Epica": {},
  "Equilibrium": {},
+ "Europe": {
+  "mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
+  "pais": "SE",
+  "escuchar": "https://open.spotify.com/artist/7Js6Lde8thlIHXggv2SCBz"
+ },
  "Evergreen Terrace": {
   "mbid": "9f94e88e-cb13-48b2-8c3d-6ff1181aca80",
   "pais": "US",
@@ -94,6 +118,11 @@
   "pais": "NL",
   "escuchar": "https://open.spotify.com/artist/2ZNTJ9Bu9QMJwBboMSpQgJ"
  },
+ "Geoff Tate": {
+  "mbid": "8382718b-c4e2-4200-8667-5b845b5da6ac",
+  "pais": "US",
+  "escuchar": "https://open.spotify.com/artist/4YGXSFiOaglXLDO92EDVeU"
+ },
  "Habak": {
   "mbid": "c86cf759-22c4-41b3-9eba-071a0f61b639",
   "escuchar": "https://habak.bandcamp.com/"
@@ -108,6 +137,15 @@
   "pais": "GB",
   "escuchar": "https://hellripper.bandcamp.com/"
  },
+ "Hirax": {
+  "mbid": "f1ff43c8-1687-4e36-974f-de136499cb56",
+  "escuchar": "https://hirax.bandcamp.com/"
+ },
+ "Ill Niño": {
+  "mbid": "91e2e08f-abd7-44d6-9a84-b8a4afa8a265",
+  "pais": "US",
+  "escuchar": "https://open.spotify.com/artist/1xJ6l1VXgGuyZ0uhu27caF"
+ },
  "Invocation Spells": {
   "mbid": "9f1de51a-b468-4265-b40d-8392be4859c5",
   "pais": "CL",
@@ -118,6 +156,7 @@
   "pais": "HR",
   "escuchar": "https://www.youtube.com/user/DinoOfficialYT"
  },
+ "Jesucristo Metalstar": {},
  "John Garcia": {
   "mbid": "89f2340a-a5c0-440e-99d2-6df0ae097eb8",
   "pais": "US",
@@ -204,6 +243,11 @@
   "pais": "AR",
   "escuchar": "https://open.spotify.com/artist/632M26jlmnCrL8CqD5i7Kd"
  },
+ "Rhapsody": {
+  "mbid": "4e0dffde-ad2d-45b7-9c75-d57ce55de061",
+  "pais": "IT",
+  "escuchar": "https://open.spotify.com/artist/0zQfrabOFYf36Ikb6PXcCY"
+ },
  "Rhapsody of Fire": {
   "mbid": "4e0dffde-ad2d-45b7-9c75-d57ce55de061",
   "pais": "IT",
@@ -214,6 +258,15 @@
   "pais": "DK",
   "escuchar": "https://royalhunt.bandcamp.com/"
  },
+ "Rush": {
+  "mbid": "534ee493-bfac-4575-a44a-0ae41e2c3fe4",
+  "pais": "CA",
+  "escuchar": "https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq"
+ },
+ "Sabïre": {
+  "mbid": "b88ce39a-60e3-4e4e-8bf7-3b920e448ab2",
+  "escuchar": "https://sabireacid7.bandcamp.com/"
+ },
  "Saor": {
   "mbid": "cf55e880-3750-4e4f-a772-0482801a7d3a",
   "escuchar": "https://saor.bandcamp.com/"
@@ -222,6 +275,11 @@
   "mbid": "a95bc046-a0bd-42f3-9c30-3b2d3d6976b9",
   "pais": "ES",
   "escuchar": "https://saurom.bandcamp.com/"
+ },
+ "Slash": {
+  "mbid": "5e7a7026-dfc5-4aba-8496-95140716f3db",
+  "pais": "US",
+  "escuchar": "https://open.spotify.com/artist/4Cqia9vrAbm7ANXbJGXsTE"
  },
  "Slipknot": {
   "mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
@@ -248,10 +306,20 @@
   "pais": "DE",
   "escuchar": "https://theocean.bandcamp.com/"
  },
+ "Thrice": {
+  "mbid": "244afcb7-fa9a-49b1-9aa6-0149512d1c52",
+  "pais": "US",
+  "escuchar": "https://officialthrice.bandcamp.com/"
+ },
  "Till Lindemann": {
   "mbid": "f71f8e0d-c109-4a50-9826-2559981d915e",
   "pais": "DE",
   "escuchar": "https://tilllindemann.bandcamp.com/"
+ },
+ "Uli Jon Roth": {
+  "mbid": "cc533920-6a69-4b14-96ff-27a4cac89365",
+  "pais": "DE",
+  "escuchar": "https://open.spotify.com/artist/2VoP4JXyxNPIoYAFdB5ssQ"
  },
  "Undercroft": {
   "mbid": "118c6760-1d8f-48ac-9139-9daf6d8a5ff3",
