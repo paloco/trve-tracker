@@ -218,6 +218,17 @@ class Paginas(Base):
         self.assertIn("https://hellripper.bandcamp.com/", portada)
         self.assertIn("youtube.com/results?search_query=Saor", portada)
 
+    def test_contacto(self):
+        self.correr()
+        for correo, veces in (("", 0), ("hola@ejemplo.test", 2)):
+            (self.tmp / "sitio.toml").write_text(f'correo = "{correo}"')
+            self.limpiar()
+            fuentes = self.generar()("fuentes/index.html")
+            self.assertEqual(fuentes.count('href="mailto:hola@ejemplo.test"'), veces)
+            self.assertEqual(fuentes.count("Escríbenos"), veces)
+            self.assertEqual("quieres corregir algo" in fuentes, bool(veces))
+            self.assertNotIn("Avísanos", fuentes)
+
 
 if __name__ == "__main__":
     unittest.main()
