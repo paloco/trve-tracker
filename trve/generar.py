@@ -1,6 +1,7 @@
 """Escribe el sitio en sitio/. HTML a mano con la biblioteca estándar."""
 import os
 import shutil
+from calendar import monthrange
 from datetime import date
 from html import escape
 from itertools import groupby
@@ -201,13 +202,19 @@ def _titulo(ev):
     return ev["titulo"], resto or ev["bajada"]
 
 
+def _filtrable(ev):
+    """Lo que app.js necesita para filtrar un show, en cualquiera de las vistas."""
+    titulo, bajada = _titulo(ev)
+    buscable = plano(" ".join([titulo, bajada or "", ev["estilo"], _lugar(ev), *ev["bandas"]]))
+    return f'data-fecha="{ev["fecha"]}" data-local="{int(ev["local"])}" data-texto="{e(buscable)}"'
+
+
 def fila(ev, hoy, raiz=""):
     anio, mes, dia = ev["fecha"].split("-")
     titulo, bajada = _titulo(ev)
     datos = [f'<span class="estilo">{e(ev["estilo"].capitalize())}</span>', e(_lugar(ev)), e(_hora(ev)), e(_precio(ev))]
-    buscable = plano(" ".join([titulo, bajada or "", ev["estilo"], _lugar(ev), *ev["bandas"]]))
     semana = DIAS_CORTOS[date.fromisoformat(ev["fecha"]).weekday()]
-    return f"""<li class="show {ev['estado']}" data-fecha="{ev['fecha']}" data-local="{int(ev['local'])}" data-texto="{e(buscable)}">
+    return f"""<li class="show {ev['estado']}" {_filtrable(ev)}>
 <time class="dia" datetime="{ev['fecha']}{'T' + ev['hora'] if ev['hora'] else ''}"><span>{semana}</span><b>{int(dia)}</b><span>{MESES[int(mes) - 1][:3].upper()}</span></time>
 <div class="info">{sellos(ev, hoy)}<h3><a href="{raiz}concierto/{ev['id']}/">{e(titulo)}</a></h3>
 {f'<p class="con">{e(bajada)}</p>' if bajada else ''}<p class="datos">{' · '.join(x for x in datos if x)}</p>
@@ -215,6 +222,26 @@ def fila(ev, hoy, raiz=""):
 <div class="acciones">{menu_agendar(ev, raiz)}{boton_entradas(ev)}</div>
 <details class="mas"><summary>Más info<span class="oculto"> de {e(ev['titulo'])}</span></summary>{ficha(ev, raiz)}</details>
 </li>"""
+
+
+def controles(vista, raiz=""):
+    """Pestañas y filtros: los mismos en la lista y en el calendario."""
+    pestanas = "".join(
+        f'<a href="{ruta}" data-vista aria-current="{"page" if nombre == vista else "false"}">{nombre}</a>'
+        for nombre, ruta in (("Lista", raiz or "./"), ("Calendario", f"{raiz}calendario/")))
+    return f"""<nav class="ancho vistas" aria-label="Vistas de la cartelera">{pestanas}</nav>
+<div class="filtros" hidden><div class="ancho" role="group" aria-label="Filtrar conciertos">
+<button type="button" class="chip" data-filtro="todo" aria-pressed="true">Todo</button>
+<button type="button" class="chip" data-filtro="finde" aria-pressed="false">Este finde</button>
+<button type="button" class="chip" data-filtro="nuevo" aria-pressed="false">Recién anunciados</button>
+<button type="button" class="chip" data-filtro="local" aria-pressed="false">Tocatas locales</button>
+<label class="oculto" for="buscar">Buscar banda, estilo o recinto</label>
+<input class="buscar" id="buscar" type="search" placeholder="Banda, estilo o recinto">
+</div></div>"""
+
+
+def aviso_viejo(informe):
+    return f"""<p class="ancho viejo" data-actualizado="{informe.get('actualizado') or ''}" hidden>Ojo: esta cartelera lleva días sin actualizarse. Revisa la ticketera antes de salir.</p>"""
 
 
 def texto_cambio(c):
@@ -238,19 +265,48 @@ def portada(eventos, informe, hoy):
     for (anio, mes), grupo in groupby(eventos, key=lambda x: x["fecha"].split("-")[:2]) if eventos else []:
         bloques.append(f'<section class="bloque"><h2 class="mes">{MESES[int(mes) - 1]} {anio}</h2><ol class="shows">{"".join(fila(x, hoy) for x in grupo)}</ol></section>')
     return pagina("trve-tracker: conciertos de metal en Santiago", f"""{cabeza("", True)}
-<div class="filtros" hidden><div class="ancho" role="group" aria-label="Filtrar conciertos">
-<button type="button" class="chip" data-filtro="todo" aria-pressed="true">Todo</button>
-<button type="button" class="chip" data-filtro="finde" aria-pressed="false">Este finde</button>
-<button type="button" class="chip" data-filtro="nuevo" aria-pressed="false">Recién anunciados</button>
-<button type="button" class="chip" data-filtro="local" aria-pressed="false">Tocatas locales</button>
-<label class="oculto" for="buscar">Buscar banda, estilo o recinto</label>
-<input class="buscar" id="buscar" type="search" placeholder="Banda, estilo o recinto">
-</div></div>
+{controles("Lista")}
 {franja_cambios(eventos, hoy)}
-<p class="ancho viejo" data-actualizado="{informe.get('actualizado') or ''}" hidden>Ojo: esta cartelera lleva días sin actualizarse. Revisa la ticketera antes de salir.</p>
+{aviso_viejo(informe)}
 <main class="ancho">{"".join(bloques)}
 <p class="vacio" role="status" {'hidden' if eventos else ''}>No hay nada en cartelera. Raro. Vuelve mañana.</p></main>
 {pie("", informe)}""", "", f"{len(eventos)} conciertos de metal por venir en Santiago, con entradas y botón para agendar.")
+
+
+def casilla(fecha, shows, hoy, raiz):
+    """Un día del calendario. En el celular solo se ve el número: al tocarlo aparecen sus shows."""
+    dia = date.fromisoformat(fecha)
+    columna = f' style="grid-column-start: {dia.weekday() + 1}"' if dia.day == 1 else ""
+    numero = f'<time datetime="{fecha}">{dia.day}</time>'
+    if not shows:
+        return f'<li class="casilla" data-dia="{fecha}"{columna}>{numero}</li>'
+    toques = []
+    for ev in shows:
+        marcas = [f"<b>{SELLOS[ev['estado']]}</b>"] if ev["estado"] in SELLOS else []
+        if es_nuevo(ev, hoy):
+            marcas.append(f'<b data-nuevo-hasta="{sumar(ev["anunciado"], DIAS_NUEVO)}">Nuevo</b>')
+        toques.append(f"""<li class="toque {ev['estado']}" {_filtrable(ev)}><a href="{raiz}concierto/{ev['id']}/">{e(_titulo(ev)[0])}</a>
+<span>{e(ev['recinto_texto'])}{', ' + ev['hora'] if ev['hora'] else ''}</span>{''.join(marcas)}</li>""")
+    return f"""<li class="casilla con-shows" data-dia="{fecha}"{columna}>{numero}
+<button type="button" class="abrir" aria-expanded="false" aria-label="Ver los shows del {corto(fecha)}">{dia.day}</button>
+<div class="toques"><p>{humano(fecha).capitalize()}</p><ul>{''.join(toques)}</ul></div></li>"""
+
+
+def pagina_calendario(eventos, informe, hoy):
+    raiz, bloques = "../", []
+    semana = "".join(f"<span>{d.capitalize()}</span>" for d in DIAS_CORTOS)
+    por_dia = {f: list(g) for f, g in groupby(eventos, key=lambda x: x["fecha"])}
+    for anio_mes in sorted({f[:7] for f in por_dia}):
+        anio, mes = map(int, anio_mes.split("-"))
+        fechas = [f"{anio_mes}-{d:02d}" for d in range(1, monthrange(anio, mes)[1] + 1)]
+        bloques.append(f"""<section class="bloque"><h2 class="mes">{MESES[mes - 1]} {anio}</h2>
+<div class="semana" aria-hidden="true">{semana}</div><ol class="grilla">{"".join(casilla(f, por_dia.get(f), hoy, raiz) for f in fechas)}</ol></section>""")
+    return pagina("Calendario de conciertos de metal en Santiago | trve-tracker", f"""{cabeza(raiz)}
+{controles("Calendario", raiz)}
+{aviso_viejo(informe)}
+<main class="ancho calendario"><h1 class="oculto">Calendario de conciertos</h1>{"".join(bloques)}
+<p class="vacio" role="status" {'hidden' if eventos else ''}>No hay nada en cartelera. Raro. Vuelve mañana.</p></main>
+{pie(raiz, informe)}""", raiz, "Todos los conciertos de metal por venir en Santiago, mes a mes.", "calendario/")
 
 
 def bloque_setlists(ev, guardados, hoy):
@@ -346,6 +402,7 @@ def ejecutar(hoy=None):
         destino.write_text(texto, encoding="utf-8", newline="")
 
     escribir("index.html", portada(vienen, informe, hoy))
+    escribir("calendario/index.html", pagina_calendario(vienen, informe, hoy))
     escribir("fuentes/index.html", pagina_fuentes(vienen, informe))
     for ev in todos:
         escribir(f"concierto/{ev['id']}/index.html", pagina_concierto(ev, guardados, informe, hoy))

@@ -132,6 +132,18 @@ class Paginas(Base):
                 destino = (pagina.parent / link.split("#")[0]).resolve()
                 self.assertTrue(destino.is_file() or (destino / "index.html").is_file(), f"{pagina}: {link}")
 
+    def test_calendario_trae_lo_mismo_que_la_lista(self):
+        self.correr()
+        leer = self.generar()
+        calendario, sacar = leer("calendario/index.html"), lambda t: re.findall(r'data-fecha="[^>]*data-texto="[^"]*"', t)
+        self.assertEqual(len(sacar(calendario)), 2)
+        self.assertEqual(sacar(calendario), sacar(leer("index.html")))
+        self.assertIn("Saor &lt;b&gt;", calendario)
+        self.assertEqual(calendario.count('class="mes"'), 2)
+        self.assertEqual(calendario.count('class="casilla'), 31 + 28)
+        # El 1 de enero de 2027 cae viernes: quinta columna.
+        self.assertIn('data-dia="2027-01-01" style="grid-column-start: 5"', calendario)
+
     def test_nuevo_dura_dos_semanas_aunque_no_haya_javascript(self):
         self.correr()
         self.correr(lambda u, c=None: AGENDA.replace("</ul>", "<li>10/02/2027 | Vomitory | Sala RBX | Santiago</li></ul>") if "resistance" in u else self.traer(u), "2027-01-02")

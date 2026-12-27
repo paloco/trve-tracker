@@ -25,6 +25,8 @@ Usa solo Python 3.11 o más nuevo, sin instalar nada más.
 
 El resto de `data/` lo escribe el robot.
 
+La lista (`index.html`) y el calendario (`calendario/`) salen de los mismos datos: no hay nada que mantener aparte.
+
 ## Publicar
 
 El paso a paso está en [PUBLICAR.md](PUBLICAR.md). Una vez publicado, el sitio se actualiza solo cada mañana.
