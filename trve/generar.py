@@ -21,7 +21,7 @@ SELLOS = {"agotado": "Agotado", "reprogramado": "Reprogramado", "cancelado": "Ca
 MEDIOS = {
     "The Resistance": ("https://www.theresistance.cl/", "Webzine chileno. Mantiene a mano un calendario de conciertos que es la columna vertebral de esta cartelera. Vayan a leerlos."),
     "Chargola": ("https://chargola.cl/", "Productora detrás de buena parte de los shows de metal de la ciudad."),
-    "Puntoticket": ("https://www.puntoticket.com/", "Ticketera. De su listado público tomamos lo que dice metal."),
+    "Puntoticket": ("https://www.puntoticket.com/", "Ticketera. De su listado público tomo lo que dice metal."),
 }
 
 
@@ -91,21 +91,21 @@ def cabeza(raiz, portada=False):
 <div class="ancho barra">{modos()}</div>"""
 
 
-def escribenos():
+def escribeme():
     """Invitación a escribir, con el correo a la vista. Vacía si sitio.toml no tiene correo."""
     correo = toml("sitio.toml").get("correo", "").strip()
-    return f'Escríbenos a <a href="mailto:{e(correo)}">{e(correo)}</a>.' if correo else ""
+    return f'Mándame un mail a <a href="mailto:{e(correo)}">{e(correo)}</a>.' if correo else ""
 
 
 def pie(raiz, informe):
-    contacto = escribenos()
+    contacto = escribeme()
     falta = f"<p>¿Falta una tocata o hay un dato malo? {contacto}</p>" if contacto else ""
     dia = informe.get("actualizado")
     return f"""<footer class="pie"><div class="ancho">
 {falta}
 <p>Los datos salen de medios, productoras y ticketeras que hacen la pega de verdad: <a href="{raiz}fuentes/">conócelos aquí</a>.</p>
 <p>Actualizado el {humano(dia) if dia else "día del juicio"}. Confirma siempre en la ticketera antes de comprar.</p>
-<p>Sitio mantenido por Pablo Ibacache y hecho con <a href="https://claude.com/" target="_blank" rel="noopener">Claude</a>, porque tan trve no soy.</p>
+<p>Soy Pablo Ibacache y mantengo este sitio. Lo hice con <a href="https://claude.com/" target="_blank" rel="noopener">Claude</a>, porque tan trve no soy.</p>
 </div></footer>
 <button type="button" class="salir">No entiendo niuna wea</button>"""
 
@@ -185,7 +185,7 @@ def ficha(ev, raiz, completa=False):
         ("Horarios", "<ul>" + "".join(f"<li>{e(x['hora'])} {e(x['banda'])}</li>" for x in ev["horarios"]) + "</ul>" if ev["horarios"] else ""),
         ("Setlists", "" if completa else f'<a href="{raiz}concierto/{ev["id"]}/#setlists">Qué han tocado antes</a>'),
         ("Compartir", f'<a href="https://wa.me/?text={quote(compartir)}" target="_blank" rel="noopener">Mandar por WhatsApp</a>'),
-        ("Lo vimos en", _fuentes(ev)),
+        ("Lo vi en", _fuentes(ev)),
     ]
     return '<dl class="ficha">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in filas if v) + "</dl>"
 
@@ -364,12 +364,12 @@ def pagina_fuentes(eventos, informe):
 
     medios = "".join(item(n, z["sitio"], z["tocata"]) for n, z in webzines.zines().items())
     propios = "".join(item(n, u, t) for n, (u, t) in MEDIOS.items())
-    contacto = escribenos()
+    contacto = escribeme()
     correcciones = f"<p>¿Eres de uno de estos medios y quieres corregir algo o salir de la lista? {contacto}</p>" if contacto else ""
     return pagina("Fuentes | trve-tracker", f"""{cabeza("../")}
 <main class="ancho prosa"><a class="volver" href="../">Volver a la cartelera</a>
 <h1>Los que hacen la pega</h1>
-<p>Aquí no descubrimos ningún concierto. Lo hacen estos medios, productoras y ticketeras; nosotros juntamos fecha, lugar y precio, y enlazamos a cada uno. No copiamos sus textos, fotos ni flyers. Si algo te sirvió, anda a leerlos a ellos.</p>
+<p>Yo no descubro ningún concierto. Lo hacen estos medios, productoras y ticketeras; yo junto fecha, lugar y precio, y enlazo a cada uno. No copio sus textos, fotos ni flyers. Si algo te sirvió, anda a leerlos a ellos.</p>
 <h2>De dónde sale la cartelera</h2><ul>{propios}</ul>
 <h2>Webzines y radios</h2><ul>{medios}</ul>
 <h2>Datos abiertos</h2><ul>
@@ -378,7 +378,7 @@ def pagina_fuentes(eventos, informe):
 <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Direcciones y metro, © sus colaboradores.</li></ul>
 <h2>Cómo funciona</h2>
 <p>Hice trve-tracker para tener a mano mi propio calendario de conciertos. No busca ganar plata; ojalá también te sirva a ti.</p>
-<p>Un robot pasa una vez al día. Cuando dos fuentes dan fechas distintas, el show queda "Por confirmar" y te decimos quién dice qué. Lo que no sabemos, no lo inventamos.</p>
+<p>Un robot pasa una vez al día. Cuando dos fuentes dan fechas distintas, el show queda "Por confirmar" y te digo quién dice qué. Lo que no sé, no lo invento.</p>
 {correcciones}
 <p>Tipografías: Anton y UnifrakturMaguntia, con licencia SIL Open Font.</p></main>
 {pie("../", informe)}""", "../", "Los medios, productoras y ticketeras de donde salen los datos de trve-tracker.", "fuentes/")

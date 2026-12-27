@@ -224,7 +224,7 @@ def con_historia(eventos, previos, hoy, fuentes_ok, ahora_iso):
             if not estructuradas & fuentes_ok["caidas"]:
                 p["falta_desde"] = p.get("falta_desde") or hoy
                 if dias_entre(p["falta_desde"], hoy) >= 2 and p["estado"] != "por_confirmar":
-                    p.update(estado="por_confirmar", aviso="Ya no aparece en las fuentes donde lo vimos. Confírmalo antes de ir.",
+                    p.update(estado="por_confirmar", aviso="Ya no aparece en las fuentes donde lo vi. Confírmalo antes de ir.",
                              secuencia=p["secuencia"] + 1, modificado=ahora_iso)
         salida.append(p)
     return sorted(salida, key=lambda e: (e["fecha"], e["hora"] or "99", e["titulo"]))
