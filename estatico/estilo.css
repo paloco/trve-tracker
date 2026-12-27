@@ -175,9 +175,10 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
 /* --- Maluli: ilegible a propósito. La salida siempre se lee. --- */
 .maluli { --texto: Unifraktur, fantasy; --titular: Unifraktur, fantasy; --acento: #fff; --gris: #fff; --sobre-acento: #000; }
 .maluli :is(button, input, .boton, .chip) { font-family: Unifraktur, fantasy; }
-.maluli :is(.cabeza p, .barra .boton, .modos, .chip, .vistas, .toque, .semana, .buscar, .mes, .ojo, .pie .ancho, .volver, .prosa > *, .grande > :not(h1, .acciones)) { filter: url(#podrido); }
+.maluli :is(.cabeza p, .barra .boton, .modos, .chip, .buscar, .mes, .ojo, .pie .ancho, .volver, .prosa > *, .grande > :not(h1, .acciones)) { filter: url(#podrido); }
 .maluli .show { filter: url(#podrido); content-visibility: auto; contain-intrinsic-size: auto 11rem; }
 .maluli .show:has(.menu[open]) { filter: none; content-visibility: visible; }
+.maluli :is(.vistas, .semana, .toque) { filter: url(#podrido); }
 .maluli .logo { background: #000; box-shadow: none; }
 .maluli .logo img { filter: invert(1) contrast(3); }
 .maluli .logo::before { display: none; }

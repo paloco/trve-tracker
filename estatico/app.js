@@ -60,6 +60,11 @@
     c.classList.toggle("abierta", c === casilla);
     c.querySelector(".abrir")?.setAttribute("aria-expanded", c === casilla);
   });
+  document.addEventListener("click", ev => {
+    const boton = ev.target.closest(".abrir");
+    if (boton) abrirDia(boton.getAttribute("aria-expanded") === "true" ? null : boton.closest(".casilla"));
+    else if (!ev.target.closest(".toques")) abrirDia(null);
+  });
   function filtrar() {
     if (!vacio) return;
     const palabras = plano(buscar.value).split(" ").filter(Boolean);
@@ -86,12 +91,7 @@
 
   // --- Menús: uno abierto a la vez, se cierran con Escape o al tocar fuera ---
   const cerrar = menos => $$(".menu[open]").forEach(m => { if (m !== menos) m.open = false; });
-  document.addEventListener("click", ev => {
-    cerrar(ev.target.closest(".menu"));
-    const boton = ev.target.closest(".abrir");
-    if (boton) abrirDia(boton.getAttribute("aria-expanded") === "true" ? null : boton.closest(".casilla"));
-    else if (!ev.target.closest(".toques")) abrirDia(null);
-  });
+  document.addEventListener("click", ev => cerrar(ev.target.closest(".menu")));
   $$("[data-copiar]").forEach(b => b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "Copiada"; }
     catch { b.textContent = b.dataset.copiar; }
