@@ -225,7 +225,7 @@ class Paginas(Base):
             self.limpiar()
             fuentes = self.generar()("fuentes/index.html")
             self.assertEqual(fuentes.count('href="mailto:hola@ejemplo.test"'), veces)
-            self.assertEqual(fuentes.count("Escríbenos"), veces)
+            self.assertEqual(fuentes.count("Mándame un mail a"), veces)
             self.assertEqual("quieres corregir algo" in fuentes, bool(veces))
             self.assertNotIn("Avísanos", fuentes)
 

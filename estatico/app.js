@@ -40,7 +40,7 @@
     todo: "No hay nada en cartelera. Raro. Vuelve mañana.",
     finde: "Nada este finde. Ordena tus vinilos.",
     nuevo: "Nada nuevo en dos semanas. Hasta los promotores duermen.",
-    local: "Ninguna tocata local a la vista. ¿Sabes de una? Avísanos.",
+    local: "Ninguna tocata local a la vista. ¿Sabes de una? Mándame un mail.",
   };
   const vacio = document.querySelector(".vacio"), buscar = document.querySelector("#buscar");
   // El filtro viaja en la dirección: se mantiene al cambiar de vista y se puede compartir.
