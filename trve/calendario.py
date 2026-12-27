@@ -66,7 +66,7 @@ def _plegar(linea):
     return "\r\n ".join([*trozos, actual])
 
 
-def _evento(ev, url, alarmas):
+def _evento(ev, url):
     ini, fin = _marcas(ev)
     dia = "" if ev["hora"] else ";VALUE=DATE"
     prefijo = "CANCELADO: " if ev["estado"] == "cancelado" else ""
@@ -78,17 +78,14 @@ def _evento(ev, url, alarmas):
         "STATUS:" + {"cancelado": "CANCELLED", "por_confirmar": "TENTATIVE"}.get(ev["estado"], "CONFIRMED"),
         *(["TRANSP:TRANSPARENT"] if not ev["hora"] else []),
     ]
-    if alarmas and ev["estado"] != "cancelado":
+    if ev["estado"] != "cancelado":
         for cuando, texto in (("-P7D", "En una semana"), ("-PT6H" if ev["hora"] else "PT10H", "Hoy")):
             lineas += ["BEGIN:VALARM", "ACTION:DISPLAY", f"TRIGGER:{cuando}", f"DESCRIPTION:{_esc(f'{texto}: {nombre_completo(ev)}')}", "END:VALARM"]
     return [*lineas, "END:VEVENT"]
 
 
-def ics(eventos, url_de, nombre=None):
-    """Un .ics. Con `nombre` es el calendario para suscribirse; sin él, un evento suelto con alarmas."""
-    lineas = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//trve-tracker//Cartelera//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"]
-    if nombre:
-        lineas += [f"X-WR-CALNAME:{_esc(nombre)}", "X-WR-TIMEZONE:America/Santiago", "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
-    for ev in eventos:
-        lineas += _evento(ev, url_de(ev), alarmas=not nombre)
-    return "\r\n".join(_plegar(l) for l in [*lineas, "END:VCALENDAR"]) + "\r\n"
+def ics(ev, url):
+    """El .ics de un concierto, para agregarlo una vez al calendario."""
+    lineas = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//trve-tracker//Cartelera//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+              *_evento(ev, url), "END:VCALENDAR"]
+    return "\r\n".join(map(_plegar, lineas)) + "\r\n"

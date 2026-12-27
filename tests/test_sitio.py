@@ -201,7 +201,16 @@ class Paginas(Base):
         self.assertIn("Ojo, cambió", leer("index.html"))
         self.assertIn("cambió de 20 de enero a 27 de marzo", leer("index.html"))
         self.assertIn("SEQUENCE:1", leer("cal/hellripper-2027-01-20.ics"))
-        self.assertIn("UID:hellripper-2027-01-20@trve-tracker", leer("trve.ics"))
+        self.assertIn("20270327", leer("cal/hellripper-2027-01-20.ics"))
+
+    def test_cada_show_se_agenda_solo_y_no_hay_suscripcion(self):
+        self.correr()
+        portada = self.generar()("index.html")
+        self.assertIn("calendar.google.com/calendar/render?action=TEMPLATE", portada)
+        self.assertIn('href="cal/hellripper-2027-01-20.ics" download', portada)
+        self.assertNotIn("Suscribir", portada)
+        self.assertNotIn("webcal:", portada)
+        self.assertFalse((self.tmp / "sitio" / "trve.ics").exists())
 
     def test_escuchar(self):
         self.correr()

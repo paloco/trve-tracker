@@ -197,7 +197,6 @@ Suele tomar algunos minutos. Cuando salga el visto verde, abre tu sitio, cambian
 
 - Ábrelo en el celular.
 - Agenda un concierto y mira que la hora sea la correcta.
-- Prueba **Suscribir mi calendario**.
 - Vuelve mañana y mira que haya cambiado la fecha de "Actualizado el…", al final de la página.
 
 ---

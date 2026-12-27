@@ -61,7 +61,6 @@ def pagina(titulo, cuerpo, raiz, descripcion=LEMA, ruta="", clase=""):
 <meta property="og:image" content="{e(abs_)}estatico/compartir.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{raiz}estatico/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="text/calendar" title="Cartelera trve-tracker" href="{raiz}trve.ics">
 <link rel="stylesheet" href="{raiz}estatico/estilo.css">
 <script src="{raiz}estatico/modo.js"></script>
 <script src="{raiz}estatico/maluli.js" defer></script>
@@ -82,16 +81,6 @@ def modos():
 </div>"""
 
 
-def suscribir():
-    webcal = base().replace("https://", "webcal://").replace("http://", "webcal://") + "trve.ics"
-    return f"""<details class="menu izq"><summary class="boton">Suscribir mi calendario</summary><div>
-<a href="https://calendar.google.com/calendar/render?cid={quote_plus(webcal)}" target="_blank" rel="noopener">Google Calendar</a>
-<a href="{e(webcal)}">Apple, Outlook y otros</a>
-<button type="button" data-copiar="{e(base())}trve.ics" hidden>Copiar la dirección</button>
-<p>Toda la cartelera en tu calendario. Los shows nuevos, los cambios y las cancelaciones llegan solos, cuando tu app refresque.</p>
-</div></details>"""
-
-
 def cabeza(raiz, portada=False):
     marca = f'<h1 class="marca">trve-tracker</h1>' if portada else f'<a class="marca" href="{raiz}">trve-tracker</a>'
     return f"""<header class="cabeza"><div class="ancho">
@@ -99,7 +88,7 @@ def cabeza(raiz, portada=False):
 {marca}
 <p class="lema">{LEMA}</p>
 </div></header>
-<div class="ancho barra">{suscribir()}{modos()}</div>"""
+<div class="ancho barra">{modos()}</div>"""
 
 
 def pie(raiz, informe):
@@ -148,7 +137,7 @@ def menu_agendar(ev, raiz):
     return f"""<details class="menu agendar"><summary class="boton" aria-label="Agendar {e(ev['titulo'])}">Agendar</summary><div>
 <a href="{e(calendario.google(ev, url_de(ev)))}" target="_blank" rel="noopener">Google Calendar</a>
 <a href="{raiz}cal/{ev['id']}.ics" download>Apple, Outlook y otros (.ics)</a>
-<p>Es una copia: si el show cambia, no se actualiza sola. Para eso, suscribe tu calendario.</p>
+<p>Si el show cambia, tu calendario no se entera. Vuelve a mirar aquí antes de salir.</p>
 </div></details>"""
 
 
@@ -406,9 +395,7 @@ def ejecutar(hoy=None):
     escribir("fuentes/index.html", pagina_fuentes(vienen, informe))
     for ev in todos:
         escribir(f"concierto/{ev['id']}/index.html", pagina_concierto(ev, guardados, informe, hoy))
-        escribir(f"cal/{ev['id']}.ics", calendario.ics([ev], url_de))
-    # Lo pasado sigue un mes en la suscripción, para que no se borre recién vivido.
-    escribir("trve.ics", calendario.ics([x for x in todos if x["fecha"] >= sumar(hoy, -30)], url_de, "trve-tracker: metal en Santiago"))
+        escribir(f"cal/{ev['id']}.ics", calendario.ics(ev, url_de(ev)))
     escribir("404.html", pagina("404 | trve-tracker", f"""{cabeza(base())}<main class="ancho prosa"><h1>Esta página se disolvió por diferencias musicales</h1>
 <p><a href="{e(base())}">Volver a la cartelera</a></p></main>{pie(base(), informe)}""", base()))
     escribir(".nojekyll", "")

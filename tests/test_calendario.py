@@ -17,29 +17,33 @@ def evento(fecha, hora=None, **k):
     return cartelera([h], {}, [], "2026-12-27", OK, "20261227T120000Z")[0][0]
 
 
+def archivo(e):
+    return ics(e, url(e))
+
+
 def desplegar(t):
     return t.replace("\r\n ", "")
 
 
 class Ics(unittest.TestCase):
     def test_hora_de_verano_e_invierno(self):
-        self.assertIn("DTSTART:20270120T230000Z", ics([evento("2027-01-20", "20:00")], url))
-        self.assertIn("DTSTART:20270530T000000Z", ics([evento("2027-05-29", "20:00")], url))
+        self.assertIn("DTSTART:20270120T230000Z", archivo(evento("2027-01-20", "20:00")))
+        self.assertIn("DTSTART:20270530T000000Z", archivo(evento("2027-05-29", "20:00")))
 
     def test_sin_hora_es_dia_completo(self):
-        t = ics([evento("2027-01-20")], url)
+        t = archivo(evento("2027-01-20"))
         self.assertIn("DTSTART;VALUE=DATE:20270120\r\nDTEND;VALUE=DATE:20270121", t)
         self.assertIn("Hora por confirmar", desplegar(t))
 
     def test_formato(self):
-        t = ics([evento("2027-01-20", "20:00")], url)
+        t = archivo(evento("2027-01-20", "20:00"))
         self.assertTrue(all(len(l.encode()) <= 75 for l in t.split("\r\n")))
         self.assertNotIn("\n", t.replace("\r\n", ""))
         self.assertIn("SUMMARY:Mar de Grises\\, la banda\\; y ñandú", desplegar(t))
         self.assertEqual(t.count("BEGIN:VALARM"), 2)
 
-    def test_suscripcion_sin_alarmas_y_con_cancelados(self):
-        t = ics([evento("2027-01-20", "20:00", estado="cancelado")], url, "trve-tracker")
+    def test_cancelado_sin_alarmas(self):
+        t = archivo(evento("2027-01-20", "20:00", estado="cancelado"))
         self.assertIn("STATUS:CANCELLED", t)
         self.assertIn("SUMMARY:CANCELADO: ", t)
         self.assertNotIn("VALARM", t)
