@@ -91,9 +91,15 @@ def cabeza(raiz, portada=False):
 <div class="ancho barra">{modos()}</div>"""
 
 
+def escribenos():
+    """Invitación a escribir, con el correo a la vista. Vacía si sitio.toml no tiene correo."""
+    correo = toml("sitio.toml").get("correo", "").strip()
+    return f'Escríbenos a <a href="mailto:{e(correo)}">{e(correo)}</a>.' if correo else ""
+
+
 def pie(raiz, informe):
-    formulario = toml("sitio.toml").get("formulario")
-    falta = f'<p><a href="{e(formulario)}" target="_blank" rel="noopener">¿Falta una tocata? Avísanos</a>. No hay que crear cuenta ni ser trve.</p>' if formulario else ""
+    contacto = escribenos()
+    falta = f"<p>¿Falta una tocata o hay un dato malo? {contacto}</p>" if contacto else ""
     dia = informe.get("actualizado")
     return f"""<footer class="pie"><div class="ancho">
 {falta}
@@ -357,8 +363,8 @@ def pagina_fuentes(eventos, informe):
 
     medios = "".join(item(n, z["sitio"], z["tocata"]) for n, z in webzines.zines().items())
     propios = "".join(item(n, u, t) for n, (u, t) in MEDIOS.items())
-    formulario = toml("sitio.toml").get("formulario")
-    contacto = f' <a href="{e(formulario)}" target="_blank" rel="noopener">Escríbenos por aquí</a> y lo vemos.' if formulario else ""
+    contacto = escribenos()
+    correcciones = f"<p>¿Eres de uno de estos medios y quieres corregir algo o salir de la lista? {contacto}</p>" if contacto else ""
     return pagina("Fuentes | trve-tracker", f"""{cabeza("../")}
 <main class="ancho prosa"><a class="volver" href="../">Volver a la cartelera</a>
 <h1>Los que hacen la pega</h1>
@@ -371,7 +377,7 @@ def pagina_fuentes(eventos, informe):
 <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Direcciones y metro, © sus colaboradores.</li></ul>
 <h2>Cómo funciona</h2>
 <p>Un robot pasa una vez al día. Cuando dos fuentes dan fechas distintas, el show queda "Por confirmar" y te decimos quién dice qué. Lo que no sabemos, no lo inventamos.</p>
-<p>¿Eres de uno de estos medios y quieres corregir algo o salir de la lista?{contacto or " Avísanos y lo hacemos."}</p>
+{correcciones}
 <p>Tipografías: Anton y UnifrakturMaguntia, con licencia SIL Open Font.</p></main>
 {pie("../", informe)}""", "../", "Los medios, productoras y ticketeras de donde salen los datos de trve-tracker.", "fuentes/")
 

@@ -21,7 +21,7 @@ Usa solo Python 3.11 o más nuevo, sin instalar nada más.
 - `data/bandas.toml`: bandas que entran solas, su estilo, y las excluidas.
 - `data/recintos.toml`: dirección, comuna y metro.
 - `data/webzines.toml`: medios con RSS. Sumar uno es agregar un bloque.
-- `data/sitio.toml`: link del formulario "¿Falta una tocata?" y dominio propio.
+- `data/sitio.toml`: correo de contacto que muestra el sitio y dominio propio.
 
 El resto de `data/` lo escribe el robot.
 
