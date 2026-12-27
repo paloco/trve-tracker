@@ -36,6 +36,13 @@ def resumir(recientes, en_chile, hoy):
     return {"recientes": utiles[:3], "chile": chile[0] if chile else None}
 
 
+def sin_ajenos(setlists, banda):
+    """Descarta los que setlist.fm atribuye a otra banda de la lista (Rhapsody / Rhapsody of Fire)."""
+    propio = bandas()[banda]["mbid"]
+    ajenos = {d["mbid"] for d in bandas().values() if d.get("mbid")} - {propio}
+    return [s for s in setlists if (s.get("artist") or {}).get("mbid") not in ajenos]
+
+
 def link_busqueda(banda):
     return "https://www.setlist.fm/search?query=" + quote(banda)
 
@@ -74,7 +81,7 @@ def ejecutar(pedir=None, hoy=None):
                 recientes = pedir(f"artist/{mbid}/setlists", p=1).get("setlist", [])
                 chile = pedir("search/setlists", artistMbid=mbid, countryCode="CL", p=1).get("setlist", [])
                 consultas += 2
-                guardados[b] = {**resumir(recientes, chile, hoy), "consultado": hoy}
+                guardados[b] = {**resumir(sin_ajenos(recientes, b), sin_ajenos(chile, b), hoy), "consultado": hoy}
             except Exception as e:  # noqa: BLE001 - sin setlists el resto del sitio funciona igual
                 fallas += 1
                 print(f"  setlists de {b}: {type(e).__name__}")
