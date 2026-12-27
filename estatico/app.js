@@ -8,17 +8,22 @@
   // Lo que solo sirve con JavaScript aparece recién aquí.
   $$(".modos, .filtros, [data-copiar]").forEach(x => { x.hidden = false; });
 
-  // --- Lista ---
-  const shows = $$(".show");
+  // --- Shows, en la lista o en el calendario ---
+  const shows = $$("[data-texto]");
   $$("[data-nuevo-hasta]").forEach(s => {
     if (s.dataset.nuevoHasta < hoy) s.remove();
-    else s.closest(".show")?.setAttribute("data-nuevo", "");
+    else s.closest("[data-texto]")?.setAttribute("data-nuevo", "");
   });
   $$(".sellos").forEach(s => { if (!s.children.length) s.remove(); });
-  shows.forEach(s => {
+  $$(".show").forEach(s => {
     if (s.dataset.fecha !== hoy) return;
     s.classList.add("hoy");
     s.querySelector(".dia span").textContent = "HOY";
+  });
+  const casillas = $$(".casilla");
+  casillas.forEach(c => {
+    c.classList.toggle("hoy", c.dataset.dia === hoy);
+    c.classList.toggle("paso", c.dataset.dia < hoy);
   });
   const aviso = document.querySelector("[data-actualizado]");
   if (aviso?.dataset.actualizado && sumar(aviso.dataset.actualizado, 3) < hoy) aviso.hidden = false;
@@ -38,7 +43,23 @@
     local: "Ninguna tocata local a la vista. ¿Sabes de una? Avísanos.",
   };
   const vacio = document.querySelector(".vacio"), buscar = document.querySelector("#buscar");
-  let filtro = "todo";
+  // El filtro viaja en la dirección: se mantiene al cambiar de vista y se puede compartir.
+  const pedido = new URLSearchParams(location.search);
+  let filtro = Object.hasOwn(FILTROS, pedido.get("ver")) ? pedido.get("ver") : "todo";
+  if (buscar && pedido.has("buscar")) buscar.value = pedido.get("buscar");
+  function recordar() {
+    const q = new URLSearchParams();
+    if (filtro !== "todo") q.set("ver", filtro);
+    if (buscar.value.trim()) q.set("buscar", buscar.value.trim());
+    const cola = q.size ? "?" + q : "";
+    history.replaceState(null, "", location.pathname + cola + location.hash);
+    $$("[data-vista]").forEach(a => { a.search = cola; });
+  }
+  // En pantallas chicas, tocar un día muestra sus shows. Uno abierto a la vez.
+  const abrirDia = casilla => casillas.forEach(c => {
+    c.classList.toggle("abierta", c === casilla);
+    c.querySelector(".abrir")?.setAttribute("aria-expanded", c === casilla);
+  });
   function filtrar() {
     if (!vacio) return;
     const palabras = plano(buscar.value).split(" ").filter(Boolean);
@@ -48,13 +69,16 @@
       s.hidden = !va;
       quedan += va;
     });
-    $$(".bloque").forEach(b => { b.hidden = !b.querySelector(".show:not([hidden])"); });
+    casillas.forEach(c => c.classList.toggle("con-shows", !!c.querySelector("[data-texto]:not([hidden])")));
+    $$(".bloque").forEach(b => { b.hidden = !b.querySelector("[data-texto]:not([hidden])"); });
+    $$("[data-filtro]").forEach(x => x.setAttribute("aria-pressed", x.dataset.filtro === filtro));
+    abrirDia(null);
+    recordar();
     vacio.hidden = quedan > 0;
     vacio.textContent = palabras.length ? `Nada para "${buscar.value.trim()}". O es muy kvlt, o no viene.` : VACIO[filtro];
   }
   $$("[data-filtro]").forEach(b => b.addEventListener("click", () => {
     filtro = b.dataset.filtro;
-    $$("[data-filtro]").forEach(x => x.setAttribute("aria-pressed", x === b));
     filtrar();
   }));
   buscar?.addEventListener("input", filtrar);
@@ -62,7 +86,12 @@
 
   // --- Menús: uno abierto a la vez, se cierran con Escape o al tocar fuera ---
   const cerrar = menos => $$(".menu[open]").forEach(m => { if (m !== menos) m.open = false; });
-  document.addEventListener("click", ev => cerrar(ev.target.closest(".menu")));
+  document.addEventListener("click", ev => {
+    cerrar(ev.target.closest(".menu"));
+    const boton = ev.target.closest(".abrir");
+    if (boton) abrirDia(boton.getAttribute("aria-expanded") === "true" ? null : boton.closest(".casilla"));
+    else if (!ev.target.closest(".toques")) abrirDia(null);
+  });
   $$("[data-copiar]").forEach(b => b.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "Copiada"; }
     catch { b.textContent = b.dataset.copiar; }
@@ -86,8 +115,9 @@
   salir?.addEventListener("click", () => { poner(anterior); document.querySelector(`[data-modo=${anterior}]`)?.focus(); });
   document.addEventListener("keydown", ev => {
     if (ev.key !== "Escape") return;
-    const abierto = document.querySelector(".menu[open]");
+    const abierto = document.querySelector(".menu[open]"), dia = document.querySelector(".casilla.abierta .abrir");
     if (abierto) { abierto.open = false; abierto.querySelector("summary").focus(); }
+    else if (dia?.offsetParent) { abrirDia(null); dia.focus(); }
     else if (raiz.classList.contains("maluli")) poner(anterior);
   });
   poner(anterior);

@@ -51,6 +51,12 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
 .modos button[aria-pressed=true] { background: var(--tinta); color: var(--papel); }
 .modos button:focus-visible { outline-offset: -5px; }
 
+/* Pestañas: lista o calendario */
+.vistas { display: flex; gap: .35rem; }
+.vistas a { padding: .55rem 1.2rem .5rem; border: 2px solid var(--linea); border-bottom: 0; border-radius: 3px 3px 0 0; font: 400 1.15rem/1.2 var(--titular); text-decoration: none; }
+.vistas a:hover { border-color: var(--tinta); }
+.vistas a[aria-current=page] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+
 /* Filtros */
 .filtros { position: sticky; top: 0; z-index: 4; padding: .6rem 0; background: var(--papel); border-block: 2px solid var(--tinta); }
 .filtros .ancho { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
@@ -92,6 +98,28 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
 .ficha dd { margin: 0; overflow-wrap: anywhere; }
 .ficha ul { margin: 0; padding: 0; list-style: none; }
 
+/* Calendario. Sin JavaScript y en pantalla chica queda como lista de días con shows. */
+.calendario { width: min(100% - 2rem, 72rem); }
+.semana, .grilla { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.semana { margin-top: .6rem; font-size: .82rem; font-weight: 600; text-align: center; }
+.semana span { padding: .3rem 0; }
+.grilla { position: relative; margin: 0; padding: 0; list-style: none; border: solid var(--linea); border-width: 1px 0 0 1px; }
+.casilla { min-width: 0; min-height: 5.5rem; padding: .4rem .5rem .6rem; border: solid var(--linea); border-width: 0 1px 1px 0; }
+.casilla > time { color: var(--gris); font-size: .9rem; }
+.casilla.con-shows { background: var(--hoja); }
+.casilla.con-shows > time { color: var(--tinta); font: 400 1.5rem/1.1 var(--titular); }
+.casilla.paso:not(.con-shows) > time { opacity: .55; }
+.casilla.hoy { box-shadow: inset 0 0 0 3px var(--acento); }
+.casilla:not(.con-shows) > :is(.abrir, .toques) { display: none; }
+.abrir, .toques > p { display: none; }
+.toques ul { margin: 0; padding: 0; list-style: none; }
+.toque { margin-top: .45rem; padding-left: .5rem; border-left: 4px solid var(--acento); font-size: .85rem; line-height: 1.3; overflow-wrap: break-word; }
+.toque a { display: block; font-size: .98rem; font-weight: 700; text-decoration: none; }
+.toque a:hover { text-decoration: underline; }
+.toque b { display: block; }
+.toque.cancelado { border-color: var(--linea); }
+.toque.cancelado a { text-decoration: line-through; }
+
 /* Página de un concierto, Fuentes y 404 */
 .volver { display: inline-block; padding: .5rem 0; }
 .grande { padding: 1rem 0 2rem; }
@@ -129,10 +157,25 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
   .ficha { grid-template-columns: 1fr; gap: 0; }
   .ficha dd { margin-bottom: .6rem; }
 }
+@media (max-width: 52rem) {
+  .js .casilla { min-height: 3.1rem; padding: 0; display: grid; }
+  .js .casilla > time { place-self: center; font: 500 1rem var(--texto); }
+  .js .casilla.con-shows > time { display: none; }
+  .js .con-shows > .abrir { display: block; min-height: 3.1rem; padding: 0; border: 0; background: var(--acento); color: var(--sobre-acento); font: 400 1.4rem/1 var(--titular); cursor: pointer; }
+  .js .abierta > .abrir { background: var(--tinta); color: var(--papel); }
+  .js .toques { display: none; }
+  /* Se ancla a la grilla y no al día: aparece bajo la semana, a todo el ancho. */
+  .js .abierta > .toques { display: block; position: absolute; z-index: 3; left: 0; right: 0; margin-top: 3.1rem; padding: .8rem 1rem 1rem; background: var(--hoja); border: 2px solid var(--tinta); box-shadow: 0 6px 18px #0004; }
+  .js .toques > p { display: block; margin: 0; font-weight: 600; }
+  .js .toque { margin-top: .7rem; font-size: 1rem; }
+  .js .toque a { padding: .2rem 0; font: 400 1.4rem/1.15 var(--titular); }
+  html:not(.js) :is(.semana, .casilla:not(.con-shows)) { display: none; }
+  html:not(.js) .grilla { display: block; }
+}
 /* --- Maluli: ilegible a propósito. La salida siempre se lee. --- */
 .maluli { --texto: Unifraktur, fantasy; --titular: Unifraktur, fantasy; --acento: #fff; --gris: #fff; --sobre-acento: #000; }
 .maluli :is(button, input, .boton, .chip) { font-family: Unifraktur, fantasy; }
-.maluli :is(.cabeza p, .barra .boton, .modos, .chip, .buscar, .mes, .ojo, .pie .ancho, .volver, .prosa > *, .grande > :not(h1, .acciones)) { filter: url(#podrido); }
+.maluli :is(.cabeza p, .barra .boton, .modos, .chip, .vistas, .toque, .semana, .buscar, .mes, .ojo, .pie .ancho, .volver, .prosa > *, .grande > :not(h1, .acciones)) { filter: url(#podrido); }
 .maluli .show { filter: url(#podrido); content-visibility: auto; contain-intrinsic-size: auto 11rem; }
 .maluli .show:has(.menu[open]) { filter: none; content-visibility: visible; }
 .maluli .logo { background: #000; box-shadow: none; }
@@ -147,4 +190,4 @@ h1, h2, h3 { font-family: var(--titular); font-weight: 400; line-height: 1.08; m
   outline: 2px solid #ff5a1f; background: #ff5a1f; color: #111; font: 700 1.1rem system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
 .maluli .salir:focus-visible { outline: 4px solid #fff; }
 
-@media print { .filtros, .barra, .acciones, .mas, .pie { display: none; } }
+@media print { .filtros, .vistas, .barra, .acciones, .mas, .pie { display: none; } }
