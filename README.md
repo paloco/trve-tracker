@@ -21,11 +21,21 @@ Usa solo Python 3.11 o más nuevo, sin instalar nada más.
 - `data/bandas.toml`: bandas que entran solas, su estilo, y las excluidas.
 - `data/recintos.toml`: dirección, comuna y metro.
 - `data/webzines.toml`: medios con RSS. Sumar uno es agregar un bloque.
-- `data/sitio.toml`: correo de contacto que muestra el sitio y dominio propio.
+- `data/sitio.toml`: correo de contacto que muestra el sitio, dominio propio y cuenta de GoatCounter para contar visitas.
 
 El resto de `data/` lo escribe el robot.
 
 La lista (`index.html`) y el calendario (`calendario/`) salen de los mismos datos: no hay nada que mantener aparte.
+
+## Visitas
+
+Se cuentan con [GoatCounter](https://www.goatcounter.com/), gratis y sin cookies. Se enciende poniendo el nombre de la cuenta en `goatcounter`, en `data/sitio.toml`.
+
+- `/`, `/calendario/`, `/concierto/…`: páginas vistas. Van sin el dominio, así que la historia sigue si el sitio se cambia de dirección.
+- `entradas/…`, `agendar/…`, `whatsapp/…`: clics en esos botones, por show. Escribe `entradas/` en el buscador del panel para ver solo esos.
+- `/404`: alguien llegó a una página que no existe.
+
+Para no contarte a ti, abre una vez el sitio con `#toggle-goatcounter` al final de la dirección, en cada navegador que uses.
 
 ## Publicar
 

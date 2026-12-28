@@ -5,3 +5,7 @@ url = ""
 # Correo de contacto. Es público: sale en el pie de todas las páginas y en "Cómo funciona".
 # Vacío = el sitio no invita a escribir.
 correo = "trvetracker@gmail.com"
+
+# Nombre de tu cuenta en https://www.goatcounter.com para contar visitas. Si entras a
+# "https://metalero.goatcounter.com", el nombre es "metalero". Vacío = no se cuenta nada.
+goatcounter = ""

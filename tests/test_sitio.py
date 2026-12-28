@@ -229,6 +229,26 @@ class Paginas(Base):
             self.assertEqual("quieres corregir algo" in fuentes, bool(veces))
             self.assertNotIn("Avísanos", fuentes)
 
+    def test_visitas(self):
+        self.correr()
+        ruta = "concierto/hellripper-2027-01-20/index.html"
+        (self.tmp / "sitio.toml").write_text('goatcounter = ""')
+        self.limpiar()
+        leer = self.generar()
+        for pagina in ("index.html", ruta, "fuentes/index.html", "404.html"):
+            self.assertNotIn("goatcounter", leer(pagina).lower())
+        (self.tmp / "sitio.toml").write_text('goatcounter = "metalero"')
+        self.limpiar()
+        leer = self.generar()
+        # La ruta no lleva la carpeta del sitio (/trve): así sobrevive a un cambio de dominio.
+        for pagina, medida in (("index.html", "/"), ("calendario/index.html", "/calendario/"),
+                               (ruta, "/concierto/hellripper-2027-01-20/"), ("404.html", "/404")):
+            self.assertEqual(leer(pagina).count('data-goatcounter="https://metalero.goatcounter.com/count"'), 1)
+            self.assertIn(f'data-goatcounter-settings="{{&quot;path&quot;: &quot;{medida}&quot;}}"', leer(pagina))
+        self.assertEqual(leer(ruta).count('data-goatcounter-click="agendar/hellripper-2027-01-20"'), 2)
+        self.assertIn('data-goatcounter-click="whatsapp/hellripper-2027-01-20"', leer(ruta))
+        self.assertIn("sin cookies", leer("fuentes/index.html"))
+
 
 if __name__ == "__main__":
     unittest.main()

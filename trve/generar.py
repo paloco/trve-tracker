@@ -1,4 +1,5 @@
 """Escribe el sitio en sitio/. HTML a mano con la biblioteca estándar."""
+import json
 import os
 import shutil
 from calendar import monthrange
@@ -42,7 +43,27 @@ def plata(n):
     return "$" + f"{n:,}".replace(",", ".")
 
 
-def pagina(titulo, cuerpo, raiz, descripcion=LEMA, ruta="", clase=""):
+def goatcounter():
+    """Nombre de la cuenta de GoatCounter. Vacío = el sitio no cuenta visitas."""
+    return toml("sitio.toml").get("goatcounter", "").strip()
+
+
+def contador(ruta):
+    """Cuenta la visita. La ruta va sin dominio ni carpeta, para que la historia siga si cambia la dirección."""
+    cuenta = goatcounter()
+    if not cuenta:
+        return ""
+    ajustes = json.dumps({"path": "/" + ruta})
+    return f"""
+<script data-goatcounter="https://{e(cuenta)}.goatcounter.com/count" data-goatcounter-settings="{e(ajustes)}" async src="https://gc.zgo.at/count.js"></script>"""
+
+
+def clic(accion, ev):
+    """Atributos para que GoatCounter cuente un clic, separado por acción y por show."""
+    return f'data-goatcounter-click="{accion}/{ev["id"]}" data-goatcounter-title="{e(accion.capitalize())}: {e(ev["titulo"])}"' if goatcounter() else ""
+
+
+def pagina(titulo, cuerpo, raiz, descripcion=LEMA, ruta="", clase="", medir=None):
     abs_ = base()
     return f"""<!doctype html>
 <html lang="es-CL">
@@ -67,7 +88,7 @@ def pagina(titulo, cuerpo, raiz, descripcion=LEMA, ruta="", clase=""):
 <script src="{raiz}estatico/app.js" defer></script>
 </head>
 <body class="{clase}">
-{cuerpo}
+{cuerpo}{contador(ruta if medir is None else medir)}
 </body>
 </html>
 """
@@ -142,8 +163,8 @@ def menu_agendar(ev, raiz):
     if ev["estado"] == "cancelado":
         return ""
     return f"""<details class="menu agendar"><summary class="boton" aria-label="Agendar {e(ev['titulo'])}">Agendar</summary><div>
-<a href="{e(calendario.google(ev, url_de(ev)))}" target="_blank" rel="noopener">Google Calendar</a>
-<a href="{raiz}cal/{ev['id']}.ics" download>Apple, Outlook y otros (.ics)</a>
+<a href="{e(calendario.google(ev, url_de(ev)))}" target="_blank" rel="noopener" {clic("agendar", ev)}>Google Calendar</a>
+<a href="{raiz}cal/{ev['id']}.ics" download {clic("agendar", ev)}>Apple, Outlook y otros (.ics)</a>
 <p>Si el show cambia, tu calendario no se entera. Vuelve a mirar aquí antes de salir.</p>
 </div></details>"""
 
@@ -151,7 +172,7 @@ def menu_agendar(ev, raiz):
 def boton_entradas(ev):
     if not ev["entradas"] or ev["estado"] == "cancelado":
         return ""
-    return f'<a class="boton" href="{e(ev["entradas"])}" target="_blank" rel="noopener" aria-label="Entradas para {e(ev["titulo"])}">Entradas</a>'
+    return f'<a class="boton" href="{e(ev["entradas"])}" target="_blank" rel="noopener" {clic("entradas", ev)} aria-label="Entradas para {e(ev["titulo"])}">Entradas</a>'
 
 
 def link_escuchar(nombre):
@@ -184,7 +205,7 @@ def ficha(ev, raiz, completa=False):
         ("Edad", e(ev["edad"])),
         ("Horarios", "<ul>" + "".join(f"<li>{e(x['hora'])} {e(x['banda'])}</li>" for x in ev["horarios"]) + "</ul>" if ev["horarios"] else ""),
         ("Setlists", "" if completa else f'<a href="{raiz}concierto/{ev["id"]}/#setlists">Qué han tocado antes</a>'),
-        ("Compartir", f'<a href="https://wa.me/?text={quote(compartir)}" target="_blank" rel="noopener">Mandar por WhatsApp</a>'),
+        ("Compartir", f'<a href="https://wa.me/?text={quote(compartir)}" target="_blank" rel="noopener" {clic("whatsapp", ev)}>Mandar por WhatsApp</a>'),
         ("Lo vi en", _fuentes(ev)),
     ]
     return '<dl class="ficha">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in filas if v) + "</dl>"
@@ -366,6 +387,8 @@ def pagina_fuentes(eventos, informe):
     propios = "".join(item(n, u, t) for n, (u, t) in MEDIOS.items())
     contacto = escribeme()
     correcciones = f"<p>¿Eres de uno de estos medios y quieres corregir algo o salir de la lista? {contacto}</p>" if contacto else ""
+    visitas = """
+<p>Cuento las visitas con <a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>, sin cookies: qué páginas se ven, desde dónde llegan y cuántas veces se aprieta Entradas, Agendar o WhatsApp. No sé quién eres.</p>""" if goatcounter() else ""
     return pagina("Fuentes | trve-tracker", f"""{cabeza("../")}
 <main class="ancho prosa"><a class="volver" href="../">Volver a la cartelera</a>
 <h1>Los que hacen la pega</h1>
@@ -378,7 +401,7 @@ def pagina_fuentes(eventos, informe):
 <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Direcciones y metro, © sus colaboradores.</li></ul>
 <h2>Cómo funciona</h2>
 <p>Hice trve-tracker para tener a mano mi propio calendario de conciertos. No busca ganar plata; ojalá también te sirva a ti.</p>
-<p>Un robot pasa una vez al día. Cuando dos fuentes dan fechas distintas, el show queda "Por confirmar" y te digo quién dice qué. Lo que no sé, no lo invento.</p>
+<p>Un robot pasa una vez al día. Cuando dos fuentes dan fechas distintas, el show queda "Por confirmar" y te digo quién dice qué. Lo que no sé, no lo invento.</p>{visitas}
 {correcciones}
 <p>Tipografías: Anton y UnifrakturMaguntia, con licencia SIL Open Font.</p></main>
 {pie("../", informe)}""", "../", "Los medios, productoras y ticketeras de donde salen los datos de trve-tracker.", "fuentes/")
@@ -405,6 +428,6 @@ def ejecutar(hoy=None):
         escribir(f"concierto/{ev['id']}/index.html", pagina_concierto(ev, guardados, informe, hoy))
         escribir(f"cal/{ev['id']}.ics", calendario.ics(ev, url_de(ev)))
     escribir("404.html", pagina("404 | trve-tracker", f"""{cabeza(base())}<main class="ancho prosa"><h1>Esta página se disolvió por diferencias musicales</h1>
-<p><a href="{e(base())}">Volver a la cartelera</a></p></main>{pie(base(), informe)}""", base()))
+<p><a href="{e(base())}">Volver a la cartelera</a></p></main>{pie(base(), informe)}""", base(), medir="404"))
     escribir(".nojekyll", "")
     return f"{len(vienen)} conciertos en sitio/index.html"
