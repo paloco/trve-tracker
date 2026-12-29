@@ -1,27 +1,4 @@
 {
- "https://powerofmetal.cl/aisa-presenta-back-in-the-street-hard-rock-aor-y-tres-conciertos-que-incluyen-a-marty-friedman-y-force/": {
-  "fuente": "PowerOfMetal.cl",
-  "titulo": "AISA presenta Back in the Street: Hard Rock, AOR y tres conciertos que incluyen a MARTY FRIEDMAN y FORCE",
-  "publicado": "2026-11-12",
-  "metal": true,
-  "fechas": [
-   "2026-11-14",
-   "2026-11-27",
-   "2026-11-28"
-  ],
-  "recintos": [
-   "cariola",
-   "subterraneo"
-  ],
-  "dia_no_calza": [
-   "2026-11-14"
-  ],
-  "precio": 5000,
-  "cargo": true,
-  "edad": "+18",
-  "puertas": "21:00",
-  "entradas": "https://www.passline.com/eventos/marty-friedman-en-santiago-2026"
- },
  "https://powerofmetal.cl/alissa-white-gluz-se-suma-a-epica-y-rhapsody-para-su-concierto-en-chile/": {
   "fuente": "PowerOfMetal.cl",
   "titulo": "ALISSA WHITE-GLUZ se suma a EPICA y RHAPSODY para su concierto en Chile",
@@ -204,18 +181,6 @@
    "caupolican"
   ]
  },
- "https://powerofmetal.cl/entrevista-moyses-kolesne-krisiun-2026/": {
-  "fuente": "PowerOfMetal.cl",
-  "titulo": "Moyses Kolesne de KRISIUN: “Tenemos una Misión: Mostrarle al Mundo lo que es el Verdadero Metal”",
-  "publicado": "2026-11-25",
-  "metal": true,
-  "fechas": [
-   "2026-11-28"
-  ],
-  "recintos": [
-   "caupolican"
-  ]
- },
  "https://powerofmetal.cl/epica-auncia-a-jorgen-munkeby-de-shining-como-invitado-especial-para-su-concierto-en-chile/": {
   "fuente": "PowerOfMetal.cl",
   "titulo": "EPICA auncia a Jørgen Munkeby de SHINING como invitado especial para su concierto en Chile",
@@ -377,18 +342,6 @@
   "fechas": [],
   "recintos": [
    "rbx"
-  ]
- },
- "https://powerofmetal.cl/live-review-marty-friedman-en-santiago-2026/": {
-  "fuente": "PowerOfMetal.cl",
-  "titulo": "MARTY FRIEDMAN en Santiago: Energía Brutal Directa De Japón",
-  "publicado": "2026-11-16",
-  "metal": true,
-  "fechas": [
-   "2026-11-28"
-  ],
-  "recintos": [
-   "cariola"
   ]
  },
  "https://powerofmetal.cl/live-review-my-dying-bride-en-chile-2026/": {
@@ -789,6 +742,17 @@
   "recintos": [],
   "precio": 5000,
   "hora": "23:59"
+ },
+ "https://www.futuro.cl/2026/12/la-joven-banda-chilena-de-heavy-metal-que-prepara-su-regreso-a-europa-para-participar-en-un-reconocido-festival-aleman/": {
+  "fuente": "Futuro",
+  "titulo": "La joven banda chilena de heavy metal que prepara su regreso a Europa para participar en un reconocido festival alemán",
+  "publicado": "2026-12-29",
+  "metal": true,
+  "fechas": [
+   "2027-04-17",
+   "2027-04-24"
+  ],
+  "recintos": []
  },
  "https://www.futuro.cl/2026/12/la-previa-perfecta-para-el-regreso-de-slipknot-a-chile-anuncian-una-gran-convencion-con-museo-de-mascaras-musica-en-vivo-y-los-clasicos-del-nu-metal/": {
   "fuente": "Futuro",
