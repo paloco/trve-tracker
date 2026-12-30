@@ -155,18 +155,6 @@
    "estadio-nacional"
   ]
  },
- "https://powerofmetal.cl/entrevista-eric-peterson-2026/": {
-  "fuente": "PowerOfMetal.cl",
-  "titulo": "Eric Peterson de TESTAMENT: «Tener sangre nueva en la banda nos devuelve el empuje de nuestra juventud»",
-  "publicado": "2026-11-24",
-  "metal": true,
-  "fechas": [
-   "2026-11-29"
-  ],
-  "recintos": [
-   "caupolican"
-  ]
- },
  "https://powerofmetal.cl/entrevista-manolo-schafler-inquisicion-2026/": {
   "fuente": "PowerOfMetal.cl",
   "titulo": "Manolo Schäfler de INQUISICIÓN: “Nuestra Decisión Ha Sido Apuntar A Lo Humano»",
@@ -910,18 +898,6 @@
   "cargo": false,
   "entradas": "https://www.passline.com/eventos/hammerfall"
  },
- "https://www.irock.cl/immolation-cuestionar-el-cielo-significa-mirar-hacia-el-abismo/?utm_source=rss&utm_medium=rss&utm_campaign=immolation-cuestionar-el-cielo-significa-mirar-hacia-el-abismo": {
-  "fuente": "iRock",
-  "titulo": "Immolation: Cuestionar el cielo significa mirar hacia el abismo",
-  "publicado": "2026-10-12",
-  "metal": true,
-  "fechas": [
-   "2026-11-29"
-  ],
-  "recintos": [
-   "caupolican"
-  ]
- },
  "https://www.irock.cl/jesucristo-metalstar-celebrara-23-anos-con-una-unica-funcion-en-el-teatro-cariola/?utm_source=rss&utm_medium=rss&utm_campaign=jesucristo-metalstar-celebrara-23-anos-con-una-unica-funcion-en-el-teatro-cariola": {
   "fuente": "iRock",
   "titulo": "Jesucristo Metalstar celebrará 23 años con una única función en el Teatro Cariola",
@@ -1349,6 +1325,19 @@
   ],
   "precio": 12000,
   "entradas": "https://www.passline.com/eventos/cumbre-del-metal-chileno-2026"
+ },
+ "https://www.rockalavena.cl/eventos-de-la-furia-del-hard-rock-a-la-arquitectura-progresiva-las-multiples-caras-de-rush/": {
+  "fuente": "Rock a la Vena",
+  "titulo": "De la furia del hard rock a la arquitectura progresiva: las múltiples caras de Rush",
+  "publicado": "2026-12-30",
+  "metal": false,
+  "fechas": [
+   "2027-01-17"
+  ],
+  "recintos": [
+   "estadio-la-florida"
+  ],
+  "entradas": "https://www.ticketmaster.cl/event/rush-live-2027-scl"
  },
  "https://www.rockalavena.cl/eventos-dino-jelusick-debuta-en-chile-con-su-proyecto-solista/": {
   "fuente": "Rock a la Vena",

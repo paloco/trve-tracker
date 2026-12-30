@@ -1,64 +1,64 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "fuentes": {
   "Chargola": {
-   "cantidad": 46,
-   "habitual": 46,
-   "ultima_vez": "2026-12-29",
+   "cantidad": 47,
+   "habitual": 47,
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "The Resistance": {
-   "cantidad": 129,
-   "habitual": 129,
-   "ultima_vez": "2026-12-27",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "cantidad": 147,
+   "habitual": 147,
+   "ultima_vez": "2026-12-30",
+   "error": null
   },
   "Puntoticket": {
    "cantidad": 22,
    "habitual": 22,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "The Pichangas": {
    "cantidad": 10,
    "habitual": 10,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "PowerOfMetal.cl": {
    "cantidad": 10,
    "habitual": 10,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "Rock Legacy": {
    "cantidad": 10,
    "habitual": 10,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "Rock a la Vena": {
    "cantidad": 10,
    "habitual": 10,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "iRock": {
    "cantidad": 12,
    "habitual": 12,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "Futuro": {
    "cantidad": 10,
    "habitual": 10,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   },
   "Blaster": {
    "cantidad": 10,
    "habitual": 10,
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "error": null
   }
  },

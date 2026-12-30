@@ -3,12 +3,42 @@
 # También puedes revisarlos uno por uno con: python3 -m trve revisar
 
 [[candidato]]
+clave = "eterna-inocencia-2027-01-20"
+estado = "pendiente"
+nombre = "Eterna Inocencia"
+fecha = "2027-01-20"
+recinto = "metronomo"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "ladrones-2027-01-24"
+estado = "pendiente"
+nombre = "Ladrones"
+fecha = "2027-01-24"
+recinto = "teatro-roma"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
 clave = "lions-law-2027-01-29"
 estado = "pendiente"
 nombre = "Lion's Law"
 fecha = "2027-01-29"
 recinto = "epicentro"
 motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "galneryus-2027-02-10"
+estado = "pendiente"
+nombre = "Galneryus"
+fecha = "2027-02-10"
+recinto = "chocolate"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
 links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
 
 [[candidato]]
@@ -39,6 +69,16 @@ motivo = "Solo aparece en una nota de Rock Legacy"
 links = ["https://www.rocklegacy.cl/2026/12/06/cartelera-aggressive-drop-fest-vol-3-confirma-el-regreso-de-bajoxtierra/"]
 
 [[candidato]]
+clave = "fauna-otono-slowdive-khruangbin-beirut-y-mas-2027-03-23"
+estado = "pendiente"
+nombre = "Fauna Otoño: Slowdive, Khruangbin, Beirut y más"
+fecha = "2027-03-23"
+recinto = "Parque Ciudad Empresarial"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
 clave = "pretty-boy-floyd-2027-03-24"
 estado = "pendiente"
 nombre = "Pretty Boy Floyd"
@@ -67,6 +107,36 @@ motivo = "No reconozco a la banda: ¿es metal o cercano?"
 links = ["https://chargola.cl/event/we-are-one-2027-130", "https://www.theresistance.cl/p/proximos-conciertos.html"]
 
 [[candidato]]
+clave = "the-human-league-2027-04-16"
+estado = "pendiente"
+nombre = "The Human League"
+fecha = "2027-04-16"
+recinto = "caupolican"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "diary-of-dreams-2027-04-17"
+estado = "pendiente"
+nombre = "Diary of Dreams"
+fecha = "2027-04-17"
+recinto = "blondie"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "cissne-2027-05-08"
+estado = "pendiente"
+nombre = "Cissné"
+fecha = "2027-05-08"
+recinto = "freedom"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
 clave = "the-cruel-intentions-nazty-gunz-loud-solution-2027-05-15"
 estado = "pendiente"
 nombre = "The Cruel Intentions + Nazty Gunz + Loud Solution"
@@ -91,4 +161,24 @@ nombre = "Hot Water Music"
 fecha = "2027-06-23"
 recinto = "ambar"
 motivo = "No reconozco a la banda: ¿es metal o cercano?"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "gehenna-2027-10-09"
+estado = "pendiente"
+nombre = "Gehenna"
+fecha = "2027-10-09"
+recinto = "freedom"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
+links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]
+
+[[candidato]]
+clave = "moi-dix-mois-2027-11-28"
+estado = "pendiente"
+nombre = "Moi dix Mois"
+fecha = "2027-11-28"
+recinto = "cariola"
+motivo = "No reconozco a la banda: ¿es metal o cercano?"
+visto = "2026-12-30"
 links = ["https://www.theresistance.cl/p/proximos-conciertos.html"]

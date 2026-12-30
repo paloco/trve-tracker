@@ -25,6 +25,11 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/necrosis-the-search-tour-125",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "necrosis-2027-01-08",
@@ -102,6 +107,11 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/avatar-118",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "avatar-2027-01-15",
@@ -137,6 +147,11 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/geoff-tate-operation-mindcrime-the-final-chapter-107",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "geoff-tate-2027-01-16",
@@ -163,7 +178,7 @@
   "precio": null,
   "cargo": null,
   "edad": null,
-  "entradas": null,
+  "entradas": "https://www.ticketmaster.cl/event/rush-live-2027-scl",
   "horarios": [],
   "estado": "confirmado",
   "aviso": null,
@@ -172,14 +187,19 @@
     "nombre": "The Resistance",
     "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
+   },
+   {
+    "nombre": "Rock a la Vena",
+    "url": "https://www.rockalavena.cl/eventos-de-la-furia-del-hard-rock-a-la-arquitectura-progresiva-las-multiples-caras-de-rush/",
+    "publicado": "2026-12-30"
    }
   ],
   "id": "rush-2027-01-17",
   "cambios": [],
   "falta_desde": null,
-  "anunciado": null,
-  "secuencia": 0,
-  "modificado": "20261227T201520Z"
+  "anunciado": "2026-12-30",
+  "secuencia": 1,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Hellripper",
@@ -207,6 +227,11 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/hellripper-94",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "hellripper-2027-01-20",
@@ -217,11 +242,12 @@
   "modificado": "20261227T195951Z"
  },
  {
-  "titulo": "Melvins",
-  "bajada": null,
+  "titulo": "Levitation Chile",
+  "bajada": "Melvins, Osees, Boris y más",
   "con": [],
   "bandas": [
-   "Melvins"
+   "Melvins",
+   "Boris"
   ],
   "fecha": "2027-01-21",
   "hora": null,
@@ -242,14 +268,19 @@
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/levitation-chile",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "levitation-chile-2027-01-21",
   "cambios": [],
   "falta_desde": null,
   "anunciado": null,
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Blaze Bayley",
@@ -311,6 +342,11 @@
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/uli-jon-roth-140",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -405,7 +441,8 @@
   "titulo": "Clouds",
   "bajada": null,
   "con": [
-   "Mar de Grises"
+   "Mar de Grises",
+   "Call ov the Void"
   ],
   "bandas": [
    "Clouds",
@@ -432,6 +469,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/clouds-debuta-en-chile-llegara-en-enero-de-2027-junto-a-call-ov-the-void/?utm_source=rss&utm_medium=rss&utm_campaign=clouds-debuta-en-chile-llegara-en-enero-de-2027-junto-a-call-ov-the-void",
     "publicado": "2026-11-16"
@@ -446,8 +488,8 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-11-16",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "D'espairsRay",
@@ -510,6 +552,11 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/a-skylit-drive-145",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "a-skylit-drive-2027-02-09",
@@ -545,6 +592,11 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/biohazard-143",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "biohazard-2027-02-11",
@@ -555,9 +607,16 @@
   "modificado": "20261227T195951Z"
  },
  {
-  "titulo": "Hirax Chargola Fucking Fest",
+  "titulo": "Chargola Fuckingfest",
   "bajada": null,
-  "con": [],
+  "con": [
+   "Hirax",
+   "Dangerous",
+   "Terror Society",
+   "Chaotic Bastard",
+   "Above/Below",
+   "Inkisitor"
+  ],
   "bandas": [
    "Hirax"
   ],
@@ -580,14 +639,19 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/hirax-chargola-fucking-fest-137",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "chargola-fuckingfest-2027-02-13",
   "cambios": [],
   "falta_desde": null,
   "anunciado": null,
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Alcest",
@@ -614,6 +678,11 @@
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/alcest-112",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -649,6 +718,11 @@
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/saor-149",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -689,6 +763,11 @@
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/eleine-en-sala-rbx-117",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -736,7 +815,7 @@
  },
  {
   "titulo": "Cavalera",
-  "bajada": null,
+  "bajada": "Chaos A.D.",
   "con": [],
   "bandas": [
    "Cavalera"
@@ -759,6 +838,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/cavalera-chaos-en-chile",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -840,6 +924,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/06/epica-y-rhapsody-llegan-al-movistar.html",
+    "publicado": "2026-06-01"
+   },
+   {
     "nombre": "PowerOfMetal.cl",
     "url": "https://powerofmetal.cl/epica-auncia-a-jorgen-munkeby-de-shining-como-invitado-especial-para-su-concierto-en-chile/",
     "publicado": "2026-11-05"
@@ -893,6 +982,11 @@
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/motionless-in-white",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/10/comienza-la-venta-general-de-entradas.html",
+    "publicado": "2026-10-01"
    },
    {
     "nombre": "PowerOfMetal.cl",
@@ -1025,6 +1119,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/overkill-regresa-a-chile-con-tres-conciertos-rancagua-valparaiso-y-santiago/?utm_source=rss&utm_medium=rss&utm_campaign=overkill-regresa-a-chile-con-tres-conciertos-rancagua-valparaiso-y-santiago",
     "publicado": "2026-10-22"
@@ -1070,6 +1169,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/el-heavy-metal-de-sabire-llegara-por-primera-vez-a-chile-en-marzo/?utm_source=rss&utm_medium=rss&utm_campaign=el-heavy-metal-de-sabire-llegara-por-primera-vez-a-chile-en-marzo",
     "publicado": "2026-10-16"
@@ -1084,7 +1188,7 @@
  },
  {
   "titulo": "Mägo de Oz",
-  "bajada": null,
+  "bajada": "día 1",
   "con": [],
   "bandas": [
    "Mägo de Oz"
@@ -1107,6 +1211,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/evento/mago-de-oz-teatro-caupolican-mar-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -1145,6 +1254,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/arch-enemy-confirma-regreso-a-chile-santiago-y-concepcion/?utm_source=rss&utm_medium=rss&utm_campaign=arch-enemy-confirma-regreso-a-chile-santiago-y-concepcion",
     "publicado": "2026-11-24"
@@ -1169,7 +1283,7 @@
  },
  {
   "titulo": "Mägo de Oz",
-  "bajada": null,
+  "bajada": "día 2",
   "con": [],
   "bandas": [
    "Mägo de Oz"
@@ -1192,6 +1306,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/evento/mago-de-oz-teatro-caupolican-mar-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -1350,6 +1469,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/vomitory-vuelve-a-chile-en-marzo-de-2027-con-su-nuevo-album-in-death-throes/?utm_source=rss&utm_medium=rss&utm_campaign=vomitory-vuelve-a-chile-en-marzo-de-2027-con-su-nuevo-album-in-death-throes",
     "publicado": "2026-10-22"
@@ -1397,6 +1521,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/slash-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -1483,6 +1612,11 @@
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/deep-purple",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "deep-purple-2027-04-15",
@@ -1520,6 +1654,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "PowerOfMetal.cl",
     "url": "https://powerofmetal.cl/lacuna-coil-confirma-su-regreso-a-chile-el-2027-con-su-fragile-world-tour/",
     "publicado": "2026-12-11"
@@ -1539,7 +1678,7 @@
  },
  {
   "titulo": "Saurom",
-  "bajada": null,
+  "bajada": "XXX Aniversario",
   "con": [],
   "bandas": [
    "Saurom"
@@ -1562,6 +1701,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/evento/saurom-2026",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
@@ -1610,7 +1754,9 @@
  {
   "titulo": "Europe",
   "bajada": null,
-  "con": [],
+  "con": [
+   "Jayler"
+  ],
   "bandas": [
    "Europe"
   ],
@@ -1633,14 +1779,19 @@
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/europe",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/the-final-countdown-europe-confirma.html",
+    "publicado": "2026-11-01"
    }
   ],
   "id": "europe-2027-04-18",
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-11-01",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Kanonenfieber",
@@ -1667,6 +1818,11 @@
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/kanonenfieber-128",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -1719,7 +1875,7 @@
  },
  {
   "titulo": "Till Lindemann",
-  "bajada": null,
+  "bajada": "día 1",
   "con": [],
   "bandas": [
    "Till Lindemann"
@@ -1742,6 +1898,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -1769,7 +1930,7 @@
  },
  {
   "titulo": "Till Lindemann",
-  "bajada": null,
+  "bajada": "día 2",
   "con": [],
   "bandas": [
    "Till Lindemann"
@@ -1792,6 +1953,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/till-lindemann-live-scl-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -1838,6 +2004,11 @@
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/floor-jansen",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "floor-jansen-2027-04-22",
@@ -1848,7 +2019,7 @@
   "modificado": "20261227T200544Z"
  },
  {
-  "titulo": "HammerFall",
+  "titulo": "Hammerfall",
   "bajada": null,
   "con": [],
   "bandas": [
@@ -1875,6 +2046,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/hammerfall-regresa-a-chile-con-show-en-el-teatro-cariola/?utm_source=rss&utm_medium=rss&utm_campaign=hammerfall-regresa-a-chile-con-show-en-el-teatro-cariola",
     "publicado": "2026-09-29"
@@ -1884,8 +2060,8 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-09-29",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Emperor",
@@ -1912,6 +2088,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/emperor",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -1975,9 +2156,13 @@
  {
   "titulo": "KK's Priest",
   "bajada": null,
-  "con": [],
+  "con": [
+   "Metal Church",
+   "Tailgunner"
+  ],
   "bandas": [
-   "KK's Priest"
+   "KK's Priest",
+   "Metal Church"
   ],
   "fecha": "2027-04-28",
   "hora": "20:00",
@@ -2005,6 +2190,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "PowerOfMetal.cl",
     "url": "https://powerofmetal.cl/metal-church-se-suma-al-debut-de-kks-priest-en-chile-junto-a-tailgunner/",
     "publicado": "2026-12-10"
@@ -2029,8 +2219,8 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-12-10",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "King Diamond",
@@ -2068,6 +2258,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "PowerOfMetal.cl",
     "url": "https://powerofmetal.cl/king-diamond-y-amon-amarth-regresan-a-chile-con-un-monumental-encuentro-del-metal-escandinavo/",
     "publicado": "2026-12-18"
@@ -2101,7 +2296,7 @@
   "modificado": "20261227T195951Z"
  },
  {
-  "titulo": "The Ocean",
+  "titulo": "The Ocean Collective",
   "bajada": null,
   "con": [],
   "bandas": [
@@ -2128,6 +2323,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion/?utm_source=rss&utm_medium=rss&utm_campaign=the-ocean-collective-regresa-a-chile-en-2027-con-conciertos-en-santiago-y-concepcion",
     "publicado": "2026-12-17"
@@ -2147,8 +2347,8 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-12-17",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Soen",
@@ -2252,13 +2452,18 @@
   "edad": null,
   "entradas": "https://ticketplus.cl/events/ill-nino",
   "horarios": [],
-  "estado": "confirmado",
+  "estado": "reprogramado",
   "aviso": null,
   "fuentes": [
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/ill-nino-123",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/ill-nino-reprograma-su-gira.html",
+    "publicado": "2026-11-01"
    }
   ],
   "id": "ill-nino-2027-05-22",
@@ -2268,12 +2473,18 @@
     "campo": "estado",
     "antes": "reprogramado",
     "despues": "confirmado"
+   },
+   {
+    "dia": "2026-12-30",
+    "campo": "estado",
+    "antes": "confirmado",
+    "despues": "reprogramado"
    }
   ],
   "falta_desde": null,
   "anunciado": "2026-11-01",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Epic Rock Fest III",
@@ -2419,6 +2630,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/la-voz-que-marco-una-era-del-metal.html",
+    "publicado": "2026-11-01"
+   },
+   {
     "nombre": "PowerOfMetal.cl",
     "url": "https://powerofmetal.cl/tarja-turunen-regresa-a-chile-para-presentar-frisson-noir-y-revivir-clasicos-de-nightwish/",
     "publicado": "2026-11-10"
@@ -2464,6 +2680,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/within-temptation-regresa-a-chile-en-junio-de-2027-con-su-gira-through-fire-and-ashes/?utm_source=rss&utm_medium=rss&utm_campaign=within-temptation-regresa-a-chile-en-junio-de-2027-con-su-gira-through-fire-and-ashes",
     "publicado": "2026-11-27"
@@ -2504,6 +2725,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "Blaster",
     "url": "https://www.blaster.cl/2026/10/equilibrium-debutara-en-chile-en-junio-de-2027/",
     "publicado": "2026-10-19"
@@ -2522,8 +2748,8 @@
   "modificado": "20261227T195951Z"
  },
  {
-  "titulo": "Mägo de Oz",
-  "bajada": null,
+  "titulo": "Javier Zeta Domínguez",
+  "bajada": "Mägo de Oz Sinfónico",
   "con": [],
   "bandas": [
    "Mägo de Oz"
@@ -2547,14 +2773,19 @@
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/javier-zeta-dominguez-presentando-mago-de-oz-sinfonico-124",
     "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
    }
   ],
   "id": "javier-zeta-dominguez-2027-06-12",
   "cambios": [],
   "falta_desde": null,
   "anunciado": null,
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "The Iron Maidens",
@@ -2619,6 +2850,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "Rock a la Vena",
     "url": "https://www.rockalavena.cl/eventos-thrice-vuelve-a-chile-en-el-marco-de-su-nueva-gira-latinoamericana/",
     "publicado": "2026-12-16"
@@ -2664,6 +2900,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/white-lion-regresa-a-chile-tras-casi-20-anos-de-espera-con-su-gira-40-years-of-pride/?utm_source=rss&utm_medium=rss&utm_campaign=white-lion-regresa-a-chile-tras-casi-20-anos-de-espera-con-su-gira-40-years-of-pride",
     "publicado": "2026-12-09"
@@ -2679,7 +2920,11 @@
  {
   "titulo": "Slipknot",
   "bajada": null,
-  "con": [],
+  "con": [
+   "Marilyn Manson",
+   "Hatebreed",
+   "Mawiza"
+  ],
   "bandas": [
    "Slipknot"
   ],
@@ -2708,8 +2953,8 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": null,
-  "secuencia": 0,
-  "modificado": "20261227T195951Z"
+  "secuencia": 1,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Omnium Gatherum",
@@ -2739,6 +2984,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
+    "publicado": null
+   },
+   {
     "nombre": "Rock a la Vena",
     "url": "https://www.rockalavena.cl/eventos-omnium-gatherum-confirma-su-debut-en-sala-rbx-en-2027/",
     "publicado": "2026-12-18"
@@ -2762,7 +3012,7 @@
   "modificado": "20261227T195951Z"
  },
  {
-  "titulo": "Power of Metal Fest",
+  "titulo": "Power of Metal Fest III",
   "bajada": null,
   "con": [],
   "bandas": [
@@ -2786,6 +3036,11 @@
    {
     "nombre": "Chargola",
     "url": "https://chargola.cl/event/powerofmetal-3-158",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    },
    {
@@ -2823,15 +3078,20 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-11-30",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Faith No More",
   "bajada": null,
-  "con": [],
+  "con": [
+   "Alice in Chains",
+   "Mastodon"
+  ],
   "bandas": [
-   "Faith No More"
+   "Faith No More",
+   "Alice in Chains",
+   "Mastodon"
   ],
   "fecha": "2027-11-04",
   "hora": null,
@@ -2854,6 +3114,11 @@
     "publicado": null
    },
    {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/2026/11/faith-no-more-confirma-su-esperado.html",
+    "publicado": "2026-11-01"
+   },
+   {
     "nombre": "iRock",
     "url": "https://www.irock.cl/faith-no-more-regresa-a-chile-junto-a-alice-in-chains-y-mastodon/?utm_source=rss&utm_medium=rss&utm_campaign=faith-no-more-regresa-a-chile-junto-a-alice-in-chains-y-mastodon",
     "publicado": "2026-11-17"
@@ -2863,12 +3128,12 @@
   "cambios": [],
   "falta_desde": null,
   "anunciado": "2026-11-01",
-  "secuencia": 1,
-  "modificado": "20261228T213530Z"
+  "secuencia": 2,
+  "modificado": "20261230T231144Z"
  },
  {
   "titulo": "Rata Blanca",
-  "bajada": null,
+  "bajada": "40 Años",
   "con": [],
   "bandas": [
    "Rata Blanca"
@@ -2891,6 +3156,11 @@
    {
     "nombre": "Puntoticket",
     "url": "https://www.puntoticket.com/evento/rata-blanca-teatro-caupolican-nov-2027",
+    "publicado": null
+   },
+   {
+    "nombre": "The Resistance",
+    "url": "https://www.theresistance.cl/p/proximos-conciertos.html",
     "publicado": null
    }
   ],
