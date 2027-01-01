@@ -2145,5 +2145,22 @@
   ],
   "precio": 38000,
   "entradas": "https://www.passline.com/eventos/the-ocean-collective"
+ },
+ "https://www.thepichangas.com/wtf/los-mejores-conciertos-a-los-que-asisti-este-2026/": {
+  "fuente": "The Pichangas",
+  "titulo": "Los mejores conciertos a los que asistí este 2026",
+  "publicado": "2026-12-31",
+  "metal": true,
+  "fechas": [],
+  "recintos": [
+   "rbx",
+   "ambar",
+   "metronomo",
+   "teleton",
+   "epicentro",
+   "cariola",
+   "santander-arena",
+   "santa-laura"
+  ]
  }
 }
