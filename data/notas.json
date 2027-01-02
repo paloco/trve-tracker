@@ -127,6 +127,23 @@
   "precio": 5000,
   "entradas": "https://www.passline.com/eventos/critical-fear-en-chile"
  },
+ "https://powerofmetal.cl/derek-tailer-fuera-de-overkill/": {
+  "fuente": "PowerOfMetal.cl",
+  "titulo": "OVERKILL desvincula a Derek Tailer tras más de dos décadas y continuará como cuarteto",
+  "publicado": "2027-01-01",
+  "metal": true,
+  "fechas": [
+   "2027-01-01",
+   "2027-03-09",
+   "2027-03-11",
+   "2027-03-12"
+  ],
+  "recintos": [
+   "teatro-san-martin",
+   "trotamundos",
+   "cariola"
+  ]
+ },
  "https://powerofmetal.cl/dino-jelusick-debutara-en-chile-con-su-proyecto-solista-en-marzo-de-2027/": {
   "fuente": "PowerOfMetal.cl",
   "titulo": "DINO JELUSICK debutará en Chile con su proyecto solista en marzo de 2027",
